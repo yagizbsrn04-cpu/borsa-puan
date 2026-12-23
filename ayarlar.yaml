@@ -1,0 +1,57 @@
+# varlik_sayisi: 0 = hepsi. Bilgisayarınız yavaşsa ya da bellek yetmezse 300 gibi bir sayı yazın.
+# likidite_dilimi: 0.5 = hepsi puanlanır; az işlem gören yarısına uyarı konur.
+piyasalar:
+  binance:
+    acik: true
+    varlik_sayisi: 0
+    haric: [USDC, FDUSD, TUSD, USDP, DAI, USDE, USD1, RLUSD, BFUSD, XUSD, USDS, PYUSD, USTC, EUR, EURI, AEUR, PAXG, XAUT, WBTC, WBETH, BNSOL]
+    periyot: 1d
+    gecmis_bar: 2000
+    ilk_egitim: 500
+    momentum: [30, 60, 90]
+    masraf: 0.006            # gidiş-dönüş alış-satış farkı ve komisyon
+    yillik_faiz: 0.05         # karşılaştırılan yıllık getiri
+    yil_gunu: 365
+    likidite_dilimi: 0.5
+  bist:
+    acik: true
+    varlik_sayisi: 0
+    bolge: tr
+    borsalar: [IST]
+    asgari_piyasa_degeri: 0
+    azami_sicrama: 0.35      # günlük fiyat sınırı varken bundan büyük hareket veri hatasıdır; o hisse atlanır
+    saat_dilimi: Europe/Istanbul
+    seans: [615, 1080]       # 10:15 - 18:00 (dakika)
+    periyot: 1d
+    gecmis_bar: 1500
+    ilk_egitim: 500
+    momentum: [60, 120, 250]
+    masraf: 0.005            # gidiş-dönüş alış-satış farkı ve komisyon
+    yillik_faiz: 0.36         # karşılaştırılan yıllık getiri
+    yil_gunu: 252
+    likidite_dilimi: 0.5
+  abd:
+    acik: true
+    varlik_sayisi: 1500      # piyasa değeri en büyük kaç hisse. Artırmak indirmeyi ve bellek kullanımını büyütür.
+    bolge: us
+    borsalar: [NMS, NGM, NCM, NYQ, ASE]
+    asgari_piyasa_degeri: 300000000
+    azami_sicrama: 5
+    saat_dilimi: America/New_York
+    seans: [585, 960]        # 09:45 - 16:00 New York
+    periyot: 1d
+    gecmis_bar: 1500
+    ilk_egitim: 500
+    momentum: [60, 120, 250]
+    masraf: 0.003            # gidiş-dönüş alış-satış farkı ve komisyon
+    yillik_faiz: 0.05         # karşılaştırılan yıllık getiri
+    yil_gunu: 252
+    likidite_dilimi: 0.5
+
+strateji:
+  endeks_ortalama: 100       # piyasa bu günlük ortalamanın altındaysa tüm puanlar düşürülür
+
+puan:
+  yukselis: 70               # bu puan ve üstü: Güçlü
+  dusus: 30                  # bu puan ve altı: Zayıf
+  zayif_piyasa_carpani: 0.6  # piyasa aşağı yönlüyken puanlar bununla çarpılır

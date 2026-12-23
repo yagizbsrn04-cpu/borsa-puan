@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Borsa Puan: daily scores for stocks and crypto</title>
+<meta name="description" content="Turkish stocks, US stocks and crypto scored out of 100 every day, with a public record of whether the scores held up.">
+<meta property="og:title" content="Borsa Puan: daily scores for stocks and crypto">
+<meta property="og:description" content="Turkish stocks, US stocks and crypto scored out of 100 every day, with a public record of whether the scores held up.">
+<meta name="theme-color" content="#2434c6">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Crect width='30' height='30' rx='6' fill='%232434c6'/%3E%3Cpath d='M4 23h22M10 23v-4M20 23v-4' stroke='%2398a4f7' stroke-width='2.4'/%3E%3Ccircle cx='21' cy='11' r='5' fill='%23ffd84d'/%3E%3C/svg%3E">
+<link rel="preload" href="font/latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<a class="atla" href="#icerik">Skip to content</a>
+<div class="alan">
+<header class="ic ust"><a class="marka" href="index.html"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path d="M2 24h26M9 24v-5M21 24v-5" stroke="#98a4f7" stroke-width="2.4" fill="none"/><circle cx="23" cy="9" r="6" fill="#ffd84d"/></svg>Borsa Puan</a><nav aria-label="Pages"><a href="index.html" aria-current=page>Scores</a><a href="track-record.html">Track record</a><a href="method.html">Method</a></nav></header>
+<main id="icerik">
+<div class="ic">
+<div class="giris"><h1>What’s strong today, and what’s weak?</h1><p>We score stocks and coins out of 100 from their price moves. Then we publish whether the scores held up.</p></div>
+<div class="arac"><div class="sekme" id="sekme" role="group" aria-label="Choose a market"></div>
+<div class="bul"><input id="ara" type="search" role="combobox" aria-expanded="false" aria-controls="oneri" aria-autocomplete="list" aria-label="Search stocks or coins" placeholder="Search stocks or coins" autocomplete="off" disabled><ul class="oneri" id="oneri" role="listbox" aria-label="Search results" hidden></ul></div></div>
+<div class="harita" id="harita"><canvas id="nokta" role="img"></canvas><div class="ipucu" id="ipucu" hidden></div></div>
+<div class="lejant" id="lejant"><span><i style="background:#ffd84d"></i>Strong, 70 and up</span><span><i style="background:#98a4f7"></i>Neutral</span><span><i style="background:#ff9d7d"></i>Weak, 30 and below</span><span>Height: change over the last 20 trading days</span></div>
+<div class="bos" id="bos" hidden><p>No scores for this market yet. Open the project folder on your computer and run:</p><code>py -V:3.13 bot.py</code></div>
+</div>
+</div>
+<section class="hukum" id="hukum" aria-label="How reliable the scores are" hidden><div class="ic"><div><span>Did the ranking hold up?</span><strong id="h1"></strong></div><div><span>Did high scorers make money?</span><strong id="h2"></strong></div><p><span id="h3" style="color:inherit"></span> <a href="track-record.html">See the track record</a></p></div></section>
+<section class="ic bolum" id="puanlar" hidden>
+<div class="lbas"><div><h2>All scores</h2><p class="soluk" id="adet" style="margin-top:8px"></p></div>
+<label>Rating<select id="yon"><option value="">All</option><option>Strong</option><option>Neutral</option><option>Weak</option></select></label>
+<label>Trading volume<select id="likit"><option value="">All</option><option value="1">Actively traded</option></select></label>
+<label>Sort by<select id="sira"><option value="puan">Highest score</option><option value="ters">Lowest score</option><option value="ay">Biggest rise</option><option value="ayters">Biggest drop</option></select></label></div>
+<p class="soluk" id="bulunan" aria-live="polite"></p>
+<table id="liste"><thead><tr><th>Score</th><th>Asset</th><th class="gizle">Rating</th><th class="gizle">Last 40 days</th><th class="sag">Last 20 days</th></tr></thead><tbody id="satirlar"></tbody></table>
+<div class="orta" id="dahaKutu"><button class="dugme" id="daha"></button></div>
+</section>
+</main>
+<dialog id="ayrinti" aria-label="Asset details"></dialog>
+<footer><div class="ic"><p>Borsa Puan is a software and data analysis project. Scores are calculated automatically, are not tailored to you, and are not investment advice.</p><a data-depo hidden href="#">Source code on GitHub</a></div></footer>
+<script src="ortak.js"></script><script src="puanlar.js"></script>
+</body>
+</html>

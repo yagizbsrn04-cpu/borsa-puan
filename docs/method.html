@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Method | Borsa Puan</title>
+<meta name="description" content="How Borsa Puan calculates and tests its scores, and what it does not know.">
+<meta property="og:title" content="Method | Borsa Puan">
+<meta property="og:description" content="How Borsa Puan calculates and tests its scores, and what it does not know.">
+<meta name="theme-color" content="#2434c6">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Crect width='30' height='30' rx='6' fill='%232434c6'/%3E%3Cpath d='M4 23h22M10 23v-4M20 23v-4' stroke='%2398a4f7' stroke-width='2.4'/%3E%3Ccircle cx='21' cy='11' r='5' fill='%23ffd84d'/%3E%3C/svg%3E">
+<link rel="preload" href="font/latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<a class="atla" href="#icerik">Skip to content</a>
+<div class="alan">
+<header class="ic ust"><a class="marka" href="index.html"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path d="M2 24h26M9 24v-5M21 24v-5" stroke="#98a4f7" stroke-width="2.4" fill="none"/><circle cx="23" cy="9" r="6" fill="#ffd84d"/></svg>Borsa Puan</a><nav aria-label="Pages"><a href="index.html">Scores</a><a href="track-record.html">Track record</a><a href="method.html" aria-current=page>Method</a></nav></header>
+<div class="ic kapak"><h1>How is a score calculated?</h1><p>From price and trading volume only. We know nothing about news, earnings or company debt.</p></div>
+</div>
+<main id="icerik" class="ic bolum"><div class="metin">
+<section><h2>A score has two halves</h2><p><strong>Momentum:</strong> Assets that rose steadily over recent months score higher than those that jumped suddenly.</p><p><strong>Machine learning:</strong> A model that reads 15 indicators ranks how likely each asset is to beat the others over the next 10 days.</p><p>The two are averaged and placed on a 0 to 100 scale against every asset scored that day. When the overall market is trending down, all scores are multiplied by 0.6.</p></section>
+<section><h2>A score of 80 is not an 80% chance</h2><p>It means the asset looks stronger today than most of the others. In a market where everything falls, a high scorer can fall too.</p></section>
+<section><h2>How do we test ourselves?</h2><ol><li>The model scores each past day using only the data available up to that day.</li><li>We look at what happened over the next 10 trading days.</li><li>A ranking that holds up is not enough. High scorers must also beat costs and interest.</li><li>Every published score is recorded and never changed afterwards.</li></ol></section>
+<section><h2>Why be careful with these results?</h2><ul><li>Companies that failed or were delisted are missing from past data, which makes results look better than they were.</li><li>Thinly traded stocks may be impossible to buy or sell at the price on paper.</li><li>A pattern that worked in the past can disappear.</li><li>Assets with less than 300 days of history, or with prices that look wrong, are not scored.</li></ul></section>
+<section><h2>Data and software</h2><p>Stock data comes from Yahoo Finance and crypto data from Binance. Scores are calculated with Python, pandas and scikit-learn. An AI tool (Claude) was used in development.</p></section>
+</div></main><footer><div class="ic"><p>Borsa Puan is a software and data analysis project. Scores are calculated automatically, are not tailored to you, and are not investment advice.</p><a data-depo hidden href="#">Source code on GitHub</a></div></footer>
+<script src="ortak.js"></script>
+</body>
+</html>
