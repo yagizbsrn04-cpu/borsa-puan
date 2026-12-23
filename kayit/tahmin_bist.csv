@@ -1,528 +1,1055 @@
 gun,sembol,puan,yon
-2026-12-23,DOCO.IS,60,Kararsız
-2026-12-23,ENERY.IS,60,Kararsız
-2026-12-23,AHGAZ.IS,60,Kararsız
-2026-12-23,BRSAN.IS,60,Kararsız
-2026-12-23,MPARK.IS,60,Kararsız
-2026-12-23,ENTRA.IS,59,Kararsız
-2026-12-23,GARAN.IS,59,Kararsız
-2026-12-23,BIMAS.IS,59,Kararsız
-2026-12-23,THYAO.IS,59,Kararsız
-2026-12-23,GMTAS.IS,59,Kararsız
-2026-12-23,TUPRS.IS,59,Kararsız
-2026-12-23,HKTM.IS,59,Kararsız
-2026-12-23,ASELS.IS,59,Kararsız
-2026-12-23,TAVHL.IS,59,Kararsız
-2026-12-23,ALARK.IS,58,Kararsız
-2026-12-23,ENJSA.IS,58,Kararsız
-2026-12-23,KRPLS.IS,58,Kararsız
-2026-12-23,TKFEN.IS,58,Kararsız
-2026-12-23,KLSYN.IS,58,Kararsız
-2026-12-23,KCHOL.IS,58,Kararsız
-2026-12-23,RYGYO.IS,58,Kararsız
-2026-12-23,EGPRO.IS,58,Kararsız
-2026-12-23,OZYSR.IS,57,Kararsız
-2026-12-23,AKSA.IS,57,Kararsız
-2026-12-23,TOASO.IS,57,Kararsız
-2026-12-23,PGSUS.IS,57,Kararsız
-2026-12-23,SANKO.IS,57,Kararsız
-2026-12-23,ALCAR.IS,57,Kararsız
-2026-12-23,ISDMR.IS,57,Kararsız
-2026-12-23,KRDMD.IS,57,Kararsız
-2026-12-23,RYSAS.IS,57,Kararsız
-2026-12-23,ULUFA.IS,56,Kararsız
-2026-12-23,EREGL.IS,56,Kararsız
-2026-12-23,TRGYO.IS,56,Kararsız
-2026-12-23,PCILT.IS,56,Kararsız
-2026-12-23,LIDFA.IS,56,Kararsız
-2026-12-23,ORGE.IS,56,Kararsız
-2026-12-23,RGYAS.IS,56,Kararsız
-2026-12-23,AGESA.IS,56,Kararsız
-2026-12-23,ARSAN.IS,56,Kararsız
-2026-12-23,ENKAI.IS,55,Kararsız
-2026-12-23,METRO.IS,55,Kararsız
-2026-12-23,YKBNK.IS,55,Kararsız
-2026-12-23,AVPGY.IS,55,Kararsız
-2026-12-23,AKFIS.IS,55,Kararsız
-2026-12-23,CIMSA.IS,55,Kararsız
-2026-12-23,OTKAR.IS,55,Kararsız
-2026-12-23,RNPOL.IS,55,Kararsız
-2026-12-23,INVES.IS,55,Kararsız
-2026-12-23,BRISA.IS,54,Kararsız
-2026-12-23,ANSGR.IS,54,Kararsız
-2026-12-23,EBEBK.IS,54,Kararsız
-2026-12-23,MHRGY.IS,54,Kararsız
-2026-12-23,SAHOL.IS,54,Kararsız
-2026-12-23,AFYON.IS,54,Kararsız
-2026-12-23,TCELL.IS,54,Kararsız
-2026-12-23,ISCTR.IS,54,Kararsız
-2026-12-23,ADGYO.IS,53,Kararsız
-2026-12-23,DEVA.IS,53,Kararsız
-2026-12-23,AYES.IS,53,Kararsız
-2026-12-23,GLYHO.IS,53,Kararsız
-2026-12-23,HALKB.IS,53,Kararsız
-2026-12-23,DOHOL.IS,53,Kararsız
-2026-12-23,HUNER.IS,53,Kararsız
-2026-12-23,ALBRK.IS,53,Kararsız
-2026-12-23,AVGYO.IS,53,Kararsız
-2026-12-23,EMNIS.IS,53,Kararsız
-2026-12-23,BAHKM.IS,52,Kararsız
-2026-12-23,EUKYO.IS,52,Kararsız
-2026-12-23,VAKBN.IS,52,Kararsız
-2026-12-23,HUBVC.IS,52,Kararsız
-2026-12-23,PKENT.IS,52,Kararsız
-2026-12-23,TCKRC.IS,52,Kararsız
-2026-12-23,KNFRT.IS,52,Kararsız
-2026-12-23,CLEBI.IS,52,Kararsız
-2026-12-23,VERUS.IS,51,Kararsız
-2026-12-23,TRMET.IS,51,Kararsız
-2026-12-23,KERVN.IS,51,Kararsız
-2026-12-23,LOGO.IS,51,Kararsız
-2026-12-23,KLYPV.IS,51,Kararsız
-2026-12-23,OYAKC.IS,51,Kararsız
-2026-12-23,KIMMR.IS,51,Kararsız
-2026-12-23,DZGYO.IS,51,Kararsız
-2026-12-23,TRCAS.IS,51,Kararsız
-2026-12-23,GSDHO.IS,50,Kararsız
-2026-12-23,AKBNK.IS,50,Kararsız
-2026-12-23,YGGYO.IS,50,Kararsız
-2026-12-23,USHOL.IS,50,Kararsız
-2026-12-23,DGNMO.IS,50,Kararsız
-2026-12-23,FROTO.IS,50,Kararsız
-2026-12-23,FORTE.IS,50,Kararsız
-2026-12-23,EGEGY.IS,50,Kararsız
-2026-12-23,FONET.IS,50,Kararsız
-2026-12-23,ZRGYO.IS,49,Kararsız
-2026-12-23,HRKET.IS,49,Kararsız
-2026-12-23,AEFES.IS,49,Kararsız
-2026-12-23,LMKDC.IS,49,Kararsız
-2026-12-23,YUNSA.IS,49,Kararsız
-2026-12-23,TABGD.IS,49,Kararsız
-2026-12-23,CMENT.IS,49,Kararsız
-2026-12-23,AKSGY.IS,49,Kararsız
-2026-12-23,PETUN.IS,49,Kararsız
-2026-12-23,GEDIK.IS,48,Kararsız
-2026-12-23,INDES.IS,48,Kararsız
-2026-12-23,BORSK.IS,48,Kararsız
-2026-12-23,MOBTL.IS,48,Kararsız
-2026-12-23,PETKM.IS,48,Kararsız
-2026-12-23,KCAER.IS,48,Kararsız
-2026-12-23,NTGAZ.IS,48,Kararsız
-2026-12-23,GWIND.IS,48,Kararsız
-2026-12-23,OZKGY.IS,47,Kararsız
-2026-12-23,AKFYE.IS,47,Kararsız
-2026-12-23,ASGYO.IS,47,Kararsız
-2026-12-23,AKMGY.IS,47,Kararsız
-2026-12-23,GLRMK.IS,47,Kararsız
-2026-12-23,EKGYO.IS,47,Kararsız
-2026-12-23,DMRGD.IS,47,Kararsız
-2026-12-23,TSKB.IS,47,Kararsız
-2026-12-23,BASCM.IS,47,Kararsız
-2026-12-23,BOBET.IS,46,Kararsız
-2026-12-23,KZGYO.IS,46,Kararsız
-2026-12-23,ISMEN.IS,46,Kararsız
-2026-12-23,AGHOL.IS,46,Kararsız
-2026-12-23,AGYO.IS,46,Kararsız
-2026-12-23,TURGG.IS,46,Kararsız
-2026-12-23,SMART.IS,46,Kararsız
-2026-12-23,OZSUB.IS,46,Kararsız
-2026-12-23,ANHYT.IS,46,Kararsız
-2026-12-23,ATATP.IS,45,Kararsız
-2026-12-23,AKCNS.IS,45,Kararsız
-2026-12-23,TBORG.IS,45,Kararsız
-2026-12-23,IZMDC.IS,45,Kararsız
-2026-12-23,TRALT.IS,45,Kararsız
-2026-12-23,PAGYO.IS,45,Kararsız
-2026-12-23,VERTU.IS,45,Kararsız
-2026-12-23,TTKOM.IS,45,Kararsız
-2026-12-23,BOSSA.IS,45,Kararsız
-2026-12-23,KRDMA.IS,44,Kararsız
-2026-12-23,PNSUT.IS,44,Kararsız
-2026-12-23,MGROS.IS,44,Kararsız
-2026-12-23,EYGYO.IS,44,Kararsız
-2026-12-23,EPLAS.IS,44,Kararsız
-2026-12-23,AYEN.IS,44,Kararsız
-2026-12-23,YBTAS.IS,44,Kararsız
-2026-12-23,ISYAT.IS,44,Kararsız
-2026-12-23,DNISI.IS,44,Kararsız
-2026-12-23,ULUUN.IS,43,Kararsız
-2026-12-23,EGGUB.IS,43,Kararsız
-2026-12-23,TRENJ.IS,43,Kararsız
-2026-12-23,MACKO.IS,43,Kararsız
-2026-12-23,SODSN.IS,43,Kararsız
-2026-12-23,BERA.IS,43,Kararsız
-2026-12-23,MNDRS.IS,43,Kararsız
-2026-12-23,SISE.IS,42,Kararsız
-2026-12-23,ATAKP.IS,42,Kararsız
-2026-12-23,OZGYO.IS,42,Kararsız
-2026-12-23,PENTA.IS,42,Kararsız
-2026-12-23,NUHCM.IS,42,Kararsız
-2026-12-23,RTALB.IS,42,Kararsız
-2026-12-23,MSGYO.IS,42,Kararsız
-2026-12-23,SOKM.IS,42,Kararsız
-2026-12-23,KONYA.IS,42,Kararsız
-2026-12-23,EFOR.IS,42,Kararsız
-2026-12-23,GARFA.IS,41,Kararsız
-2026-12-23,AKSEN.IS,41,Kararsız
-2026-12-23,GOLTS.IS,41,Kararsız
-2026-12-23,ERSU.IS,41,Kararsız
-2026-12-23,KRONT.IS,41,Kararsız
-2026-12-23,INTEK.IS,41,Kararsız
-2026-12-23,GSDDE.IS,41,Kararsız
-2026-12-23,BRKSN.IS,41,Kararsız
-2026-12-23,ASUZU.IS,41,Kararsız
-2026-12-23,VKGYO.IS,40,Kararsız
-2026-12-23,MARBL.IS,40,Kararsız
-2026-12-23,EGEEN.IS,40,Kararsız
-2026-12-23,SANFM.IS,40,Kararsız
-2026-12-23,ALTNY.IS,40,Kararsız
-2026-12-23,FLAP.IS,40,Kararsız
-2026-12-23,QNBTR.IS,40,Kararsız
-2026-12-23,AKENR.IS,40,Kararsız
-2026-12-23,SONME.IS,40,Kararsız
-2026-12-23,ALGYO.IS,39,Kararsız
-2026-12-23,ANGEN.IS,39,Kararsız
-2026-12-23,ISFIN.IS,39,Kararsız
-2026-12-23,KORDS.IS,39,Kararsız
-2026-12-23,DURDO.IS,39,Kararsız
-2026-12-23,BESLR.IS,39,Kararsız
-2026-12-23,BASGZ.IS,39,Kararsız
-2026-12-23,ORMA.IS,39,Kararsız
-2026-12-23,CATES.IS,38,Kararsız
-2026-12-23,ESCOM.IS,38,Kararsız
-2026-12-23,VAKFN.IS,38,Kararsız
-2026-12-23,TTRAK.IS,38,Kararsız
-2026-12-23,BMSTL.IS,38,Kararsız
-2026-12-23,DOAS.IS,38,Kararsız
-2026-12-23,BIOEN.IS,38,Kararsız
-2026-12-23,MEDTR.IS,38,Kararsız
-2026-12-23,MAALT.IS,38,Kararsız
-2026-12-23,CRFSA.IS,38,Kararsız
-2026-12-23,TNZTP.IS,37,Kararsız
-2026-12-23,HLGYO.IS,37,Kararsız
-2026-12-23,SAYAS.IS,37,Kararsız
-2026-12-23,ALKIM.IS,37,Kararsız
-2026-12-23,MIATK.IS,37,Kararsız
-2026-12-23,ARDYZ.IS,37,Kararsız
-2026-12-23,SAFKR.IS,37,Kararsız
-2026-12-23,AYDEM.IS,37,Kararsız
-2026-12-23,KLGYO.IS,36,Kararsız
-2026-12-23,BALAT.IS,36,Kararsız
-2026-12-23,VANGD.IS,36,Kararsız
-2026-12-23,AKFGY.IS,36,Kararsız
-2026-12-23,KUTPO.IS,36,Kararsız
-2026-12-23,VBTYZ.IS,36,Kararsız
-2026-12-23,AYCES.IS,36,Kararsız
-2026-12-23,EUYO.IS,36,Kararsız
-2026-12-23,MEPET.IS,35,Kararsız
-2026-12-23,GRSEL.IS,35,Kararsız
-2026-12-23,GUBRF.IS,35,Kararsız
-2026-12-23,DAGI.IS,35,Kararsız
-2026-12-23,MOGAN.IS,35,Kararsız
-2026-12-23,FMIZP.IS,35,Kararsız
-2026-12-23,MZHLD.IS,35,Kararsız
-2026-12-23,ATLAS.IS,35,Kararsız
-2026-12-23,NTHOL.IS,35,Kararsız
-2026-12-23,KENT.IS,35,Kararsız
-2026-12-23,IHLGM.IS,34,Kararsız
-2026-12-23,BLUME.IS,34,Kararsız
-2026-12-23,ISBIR.IS,34,Kararsız
-2026-12-23,MAKIM.IS,34,Kararsız
-2026-12-23,TUREX.IS,34,Kararsız
-2026-12-23,YEOTK.IS,34,Kararsız
-2026-12-23,HTTBT.IS,34,Kararsız
-2026-12-23,TGSAS.IS,34,Kararsız
-2026-12-23,ACSEL.IS,33,Kararsız
-2026-12-23,ARTMS.IS,33,Kararsız
-2026-12-23,KLKIM.IS,33,Kararsız
-2026-12-23,SELEC.IS,33,Kararsız
-2026-12-23,KOCMT.IS,33,Kararsız
-2026-12-23,MEGMT.IS,33,Kararsız
-2026-12-23,SRVGY.IS,33,Kararsız
-2026-12-23,MAVI.IS,33,Kararsız
-2026-12-23,OYAYO.IS,33,Kararsız
-2026-12-23,SEYKM.IS,32,Kararsız
-2026-12-23,SNGYO.IS,32,Kararsız
-2026-12-23,ULKER.IS,32,Kararsız
-2026-12-23,CEMZY.IS,32,Kararsız
-2026-12-23,PNLSN.IS,32,Kararsız
-2026-12-23,PRDGS.IS,32,Kararsız
-2026-12-23,MRGYO.IS,32,Kararsız
-2026-12-23,BEGYO.IS,32,Kararsız
-2026-12-23,NIBAS.IS,31,Kararsız
-2026-12-23,ATEKS.IS,31,Kararsız
-2026-12-23,CGCAM.IS,31,Kararsız
-2026-12-23,SUWEN.IS,31,Kararsız
-2026-12-23,GEREL.IS,31,Kararsız
-2026-12-23,AKGRT.IS,31,Kararsız
-2026-12-23,ECILC.IS,31,Kararsız
-2026-12-23,PLTUR.IS,31,Kararsız
-2026-12-23,DOGUB.IS,31,Kararsız
-2026-12-23,VESBE.IS,31,Kararsız
-2026-12-23,ARCLK.IS,30,Kararsız
-2026-12-23,BAYRK.IS,30,Kararsız
-2026-12-23,DOKTA.IS,30,Kararsız
-2026-12-23,BIENY.IS,30,Kararsız
-2026-12-23,KRDMB.IS,30,Düşüş beklentisi
-2026-12-23,DIRIT.IS,30,Düşüş beklentisi
-2026-12-23,RUBNS.IS,30,Düşüş beklentisi
-2026-12-23,IHEVA.IS,30,Düşüş beklentisi
-2026-12-23,PRKME.IS,29,Düşüş beklentisi
-2026-12-23,BRYAT.IS,29,Düşüş beklentisi
-2026-12-23,BRKO.IS,29,Düşüş beklentisi
-2026-12-23,CWENE.IS,29,Düşüş beklentisi
-2026-12-23,BANVT.IS,29,Düşüş beklentisi
-2026-12-23,HDFGS.IS,29,Düşüş beklentisi
-2026-12-23,ASTOR.IS,29,Düşüş beklentisi
-2026-12-23,KTLEV.IS,29,Düşüş beklentisi
-2026-12-23,YYLGD.IS,29,Düşüş beklentisi
-2026-12-23,VAKKO.IS,28,Düşüş beklentisi
-2026-12-23,GOZDE.IS,28,Düşüş beklentisi
-2026-12-23,ATSYH.IS,28,Düşüş beklentisi
-2026-12-23,KARSN.IS,28,Düşüş beklentisi
-2026-12-23,DESA.IS,28,Düşüş beklentisi
-2026-12-23,A1YEN.IS,28,Düşüş beklentisi
-2026-12-23,KLSER.IS,28,Düşüş beklentisi
-2026-12-23,SERNT.IS,28,Düşüş beklentisi
-2026-12-23,ISGSY.IS,28,Düşüş beklentisi
-2026-12-23,SEGYO.IS,27,Düşüş beklentisi
-2026-12-23,IHGZT.IS,27,Düşüş beklentisi
-2026-12-23,SARKY.IS,27,Düşüş beklentisi
-2026-12-23,KOTON.IS,27,Düşüş beklentisi
-2026-12-23,LKMNH.IS,27,Düşüş beklentisi
-2026-12-23,GEDZA.IS,27,Düşüş beklentisi
-2026-12-23,GOODY.IS,27,Düşüş beklentisi
-2026-12-23,EKSUN.IS,27,Düşüş beklentisi
-2026-12-23,BIGEN.IS,27,Düşüş beklentisi
-2026-12-23,MERIT.IS,26,Düşüş beklentisi
-2026-12-23,DOFER.IS,26,Düşüş beklentisi
-2026-12-23,CANTE.IS,26,Düşüş beklentisi
-2026-12-23,KOPOL.IS,26,Düşüş beklentisi
-2026-12-23,CASA.IS,26,Düşüş beklentisi
-2026-12-23,ONCSM.IS,26,Düşüş beklentisi
-2026-12-23,EUPWR.IS,26,Düşüş beklentisi
-2026-12-23,UNLU.IS,26,Düşüş beklentisi
-2026-12-23,OYLUM.IS,25,Düşüş beklentisi
-2026-12-23,CMBTN.IS,25,Düşüş beklentisi
-2026-12-23,KMPUR.IS,25,Düşüş beklentisi
-2026-12-23,ELITE.IS,25,Düşüş beklentisi
-2026-12-23,EDIP.IS,25,Düşüş beklentisi
-2026-12-23,ETYAT.IS,25,Düşüş beklentisi
-2026-12-23,KFEIN.IS,25,Düşüş beklentisi
-2026-12-23,GRNYO.IS,25,Düşüş beklentisi
-2026-12-23,CUSAN.IS,24,Düşüş beklentisi
-2026-12-23,KTSKR.IS,24,Düşüş beklentisi
-2026-12-23,INFO.IS,24,Düşüş beklentisi
-2026-12-23,NETAS.IS,24,Düşüş beklentisi
-2026-12-23,TSGYO.IS,24,Düşüş beklentisi
-2026-12-23,SANEL.IS,24,Düşüş beklentisi
-2026-12-23,PRKAB.IS,24,Düşüş beklentisi
-2026-12-23,ALFAS.IS,24,Düşüş beklentisi
-2026-12-23,KATMR.IS,24,Düşüş beklentisi
-2026-12-23,OZRDN.IS,24,Düşüş beklentisi
-2026-12-23,TKNSA.IS,23,Düşüş beklentisi
-2026-12-23,FZLGY.IS,23,Düşüş beklentisi
-2026-12-23,MRSHL.IS,23,Düşüş beklentisi
-2026-12-23,MTRYO.IS,23,Düşüş beklentisi
-2026-12-23,SUMAS.IS,23,Düşüş beklentisi
-2026-12-23,DENGE.IS,23,Düşüş beklentisi
-2026-12-23,PSGYO.IS,23,Düşüş beklentisi
-2026-12-23,ERCB.IS,23,Düşüş beklentisi
-2026-12-23,KRSTL.IS,23,Düşüş beklentisi
-2026-12-23,NUGYO.IS,22,Düşüş beklentisi
-2026-12-23,CONSE.IS,22,Düşüş beklentisi
-2026-12-23,ODAS.IS,22,Düşüş beklentisi
-2026-12-23,FADE.IS,22,Düşüş beklentisi
-2026-12-23,KARTN.IS,22,Düşüş beklentisi
-2026-12-23,TARKM.IS,22,Düşüş beklentisi
-2026-12-23,GENIL.IS,22,Düşüş beklentisi
-2026-12-23,IHLAS.IS,22,Düşüş beklentisi
-2026-12-23,QUAGR.IS,22,Düşüş beklentisi
-2026-12-23,GESAN.IS,21,Düşüş beklentisi
-2026-12-23,SILVR.IS,21,Düşüş beklentisi
-2026-12-23,YONGA.IS,21,Düşüş beklentisi
-2026-12-23,ISKPL.IS,21,Düşüş beklentisi
-2026-12-23,IHYAY.IS,21,Düşüş beklentisi
-2026-12-23,TLMAN.IS,21,Düşüş beklentisi
-2026-12-23,MARMR.IS,21,Düşüş beklentisi
-2026-12-23,SEGMN.IS,20,Düşüş beklentisi
-2026-12-23,PINSU.IS,20,Düşüş beklentisi
-2026-12-23,AHSGY.IS,20,Düşüş beklentisi
-2026-12-23,EKIZ.IS,20,Düşüş beklentisi
-2026-12-23,ICBCT.IS,20,Düşüş beklentisi
-2026-12-23,AVHOL.IS,20,Düşüş beklentisi
-2026-12-23,DERIM.IS,20,Düşüş beklentisi
-2026-12-23,ZOREN.IS,20,Düşüş beklentisi
-2026-12-23,KLMSN.IS,20,Düşüş beklentisi
-2026-12-23,ERBOS.IS,20,Düşüş beklentisi
-2026-12-23,OYYAT.IS,19,Düşüş beklentisi
-2026-12-23,BAGFS.IS,19,Düşüş beklentisi
-2026-12-23,JANTS.IS,19,Düşüş beklentisi
-2026-12-23,CEOEM.IS,19,Düşüş beklentisi
-2026-12-23,HOROZ.IS,19,Düşüş beklentisi
-2026-12-23,TRILC.IS,19,Düşüş beklentisi
-2026-12-23,VESTL.IS,19,Düşüş beklentisi
-2026-12-23,LRSHO.IS,19,Düşüş beklentisi
-2026-12-23,INTEM.IS,19,Düşüş beklentisi
-2026-12-23,KUVVA.IS,18,Düşüş beklentisi
-2026-12-23,BIZIM.IS,18,Düşüş beklentisi
-2026-12-23,MOPAS.IS,18,Düşüş beklentisi
-2026-12-23,PAMEL.IS,18,Düşüş beklentisi
-2026-12-23,YIGIT.IS,18,Düşüş beklentisi
-2026-12-23,CEMTS.IS,18,Düşüş beklentisi
-2026-12-23,IZENR.IS,18,Düşüş beklentisi
-2026-12-23,SAMAT.IS,18,Düşüş beklentisi
-2026-12-23,LUKSK.IS,18,Düşüş beklentisi
-2026-12-23,RODRG.IS,17,Düşüş beklentisi
-2026-12-23,SOKE.IS,17,Düşüş beklentisi
-2026-12-23,GLCVY.IS,17,Düşüş beklentisi
-2026-12-23,ULUSE.IS,17,Düşüş beklentisi
-2026-12-23,ISSEN.IS,17,Düşüş beklentisi
-2026-12-23,BALSU.IS,17,Düşüş beklentisi
-2026-12-23,AKSUE.IS,17,Düşüş beklentisi
-2026-12-23,PASEU.IS,17,Düşüş beklentisi
-2026-12-23,AVTUR.IS,17,Düşüş beklentisi
-2026-12-23,PSDTC.IS,16,Düşüş beklentisi
-2026-12-23,ECZYT.IS,16,Düşüş beklentisi
-2026-12-23,INGRM.IS,16,Düşüş beklentisi
-2026-12-23,OBASE.IS,16,Düşüş beklentisi
-2026-12-23,GENTS.IS,16,Düşüş beklentisi
-2026-12-23,ULAS.IS,16,Düşüş beklentisi
-2026-12-23,KSTUR.IS,16,Düşüş beklentisi
-2026-12-23,ADESE.IS,16,Düşüş beklentisi
-2026-12-23,VKING.IS,16,Düşüş beklentisi
-2026-12-23,OBAMS.IS,15,Düşüş beklentisi
-2026-12-23,OFSYM.IS,15,Düşüş beklentisi
-2026-12-23,ARASE.IS,15,Düşüş beklentisi
-2026-12-23,BVSAN.IS,15,Düşüş beklentisi
-2026-12-23,LILAK.IS,15,Düşüş beklentisi
-2026-12-23,GLBMD.IS,15,Düşüş beklentisi
-2026-12-23,TURSG.IS,15,Düşüş beklentisi
-2026-12-23,HURGZ.IS,15,Düşüş beklentisi
-2026-12-23,YYAPI.IS,14,Düşüş beklentisi
-2026-12-23,PARSN.IS,14,Düşüş beklentisi
-2026-12-23,LINK.IS,14,Düşüş beklentisi
-2026-12-23,YATAS.IS,14,Düşüş beklentisi
-2026-12-23,PAPIL.IS,14,Düşüş beklentisi
-2026-12-23,OTTO.IS,14,Düşüş beklentisi
-2026-12-23,ICUGS.IS,14,Düşüş beklentisi
-2026-12-23,BLCYT.IS,14,Düşüş beklentisi
-2026-12-23,HATSN.IS,14,Düşüş beklentisi
-2026-12-23,VKFYO.IS,13,Düşüş beklentisi
-2026-12-23,MERCN.IS,13,Düşüş beklentisi
-2026-12-23,AGROT.IS,13,Düşüş beklentisi
-2026-12-23,DGATE.IS,13,Düşüş beklentisi
-2026-12-23,BURCE.IS,13,Düşüş beklentisi
-2026-12-23,TATEN.IS,13,Düşüş beklentisi
-2026-12-23,DYOBY.IS,13,Düşüş beklentisi
-2026-12-23,SKYLP.IS,13,Düşüş beklentisi
-2026-12-23,IMASM.IS,12,Düşüş beklentisi
-2026-12-23,ARENA.IS,12,Düşüş beklentisi
-2026-12-23,COSMO.IS,12,Düşüş beklentisi
-2026-12-23,EUHOL.IS,12,Düşüş beklentisi
-2026-12-23,BRLSM.IS,12,Düşüş beklentisi
-2026-12-23,VRGYO.IS,12,Düşüş beklentisi
-2026-12-23,PENGD.IS,12,Düşüş beklentisi
-2026-12-23,POLTK.IS,12,Düşüş beklentisi
-2026-12-23,BORLS.IS,12,Düşüş beklentisi
-2026-12-23,ESCAR.IS,12,Düşüş beklentisi
-2026-12-23,BTCIM.IS,11,Düşüş beklentisi
-2026-12-23,ALCTL.IS,11,Düşüş beklentisi
-2026-12-23,YESIL.IS,11,Düşüş beklentisi
-2026-12-23,ISGYO.IS,11,Düşüş beklentisi
-2026-12-23,YAPRK.IS,11,Düşüş beklentisi
-2026-12-23,VSNMD.IS,11,Düşüş beklentisi
-2026-12-23,DGGYO.IS,11,Düşüş beklentisi
-2026-12-23,TEKTU.IS,11,Düşüş beklentisi
-2026-12-23,TMPOL.IS,10,Düşüş beklentisi
-2026-12-23,ENSRI.IS,10,Düşüş beklentisi
-2026-12-23,SNICA.IS,10,Düşüş beklentisi
-2026-12-23,BEYAZ.IS,10,Düşüş beklentisi
-2026-12-23,ONRYT.IS,10,Düşüş beklentisi
-2026-12-23,EDATA.IS,10,Düşüş beklentisi
-2026-12-23,ANELE.IS,10,Düşüş beklentisi
-2026-12-23,CEMAS.IS,10,Düşüş beklentisi
-2026-12-23,KRVGD.IS,10,Düşüş beklentisi
-2026-12-23,KZBGY.IS,9,Düşüş beklentisi
-2026-12-23,KAREL.IS,9,Düşüş beklentisi
-2026-12-23,SURGY.IS,9,Düşüş beklentisi
-2026-12-23,TMSN.IS,9,Düşüş beklentisi
-2026-12-23,DESPC.IS,9,Düşüş beklentisi
-2026-12-23,DOFRB.IS,9,Düşüş beklentisi
-2026-12-23,BYDNR.IS,9,Düşüş beklentisi
-2026-12-23,AVOD.IS,8,Düşüş beklentisi
-2026-12-23,SKYMD.IS,8,Düşüş beklentisi
-2026-12-23,DCTTR.IS,8,Düşüş beklentisi
-2026-12-23,PATEK.IS,8,Düşüş beklentisi
-2026-12-23,GOKNR.IS,8,Düşüş beklentisi
-2026-12-23,AZTEK.IS,8,Düşüş beklentisi
-2026-12-23,YAYLA.IS,8,Düşüş beklentisi
-2026-12-23,IZINV.IS,8,Düşüş beklentisi
-2026-12-23,ESEN.IS,8,Düşüş beklentisi
-2026-12-23,ZEDUR.IS,8,Düşüş beklentisi
-2026-12-23,KONKA.IS,8,Düşüş beklentisi
-2026-12-23,CRDFA.IS,7,Düşüş beklentisi
-2026-12-23,GIPTA.IS,7,Düşüş beklentisi
-2026-12-23,OSTIM.IS,7,Düşüş beklentisi
-2026-12-23,BINHO.IS,7,Düşüş beklentisi
-2026-12-23,BMSCH.IS,7,Düşüş beklentisi
-2026-12-23,MTRKS.IS,7,Düşüş beklentisi
-2026-12-23,BRKVY.IS,7,Düşüş beklentisi
-2026-12-23,SMRTG.IS,7,Düşüş beklentisi
-2026-12-23,MAKTK.IS,6,Düşüş beklentisi
-2026-12-23,DAPGM.IS,6,Düşüş beklentisi
-2026-12-23,REEDR.IS,6,Düşüş beklentisi
-2026-12-23,SDTTR.IS,6,Düşüş beklentisi
-2026-12-23,BIGCH.IS,6,Düşüş beklentisi
-2026-12-23,BURVA.IS,6,Düşüş beklentisi
-2026-12-23,HATEK.IS,6,Düşüş beklentisi
-2026-12-23,LYDYE.IS,6,Düşüş beklentisi
-2026-12-23,GATEG.IS,6,Düşüş beklentisi
-2026-12-23,GZNMI.IS,5,Düşüş beklentisi
-2026-12-23,EGEPO.IS,5,Düşüş beklentisi
-2026-12-23,GRTHO.IS,5,Düşüş beklentisi
-2026-12-23,KAYSE.IS,5,Düşüş beklentisi
-2026-12-23,MEKAG.IS,5,Düşüş beklentisi
-2026-12-23,RAYSG.IS,5,Düşüş beklentisi
-2026-12-23,ALKA.IS,5,Düşüş beklentisi
-2026-12-23,BARMA.IS,5,Düşüş beklentisi
-2026-12-23,KAPLM.IS,5,Düşüş beklentisi
-2026-12-23,MMCAS.IS,4,Düşüş beklentisi
-2026-12-23,SASA.IS,4,Düşüş beklentisi
-2026-12-23,BUCIM.IS,4,Düşüş beklentisi
-2026-12-23,TDGYO.IS,4,Düşüş beklentisi
-2026-12-23,ARMGD.IS,4,Düşüş beklentisi
-2026-12-23,TEZOL.IS,4,Düşüş beklentisi
-2026-12-23,SMRVA.IS,4,Düşüş beklentisi
-2026-12-23,IHAAS.IS,4,Düşüş beklentisi
-2026-12-23,ALVES.IS,4,Düşüş beklentisi
-2026-12-23,EKOS.IS,3,Düşüş beklentisi
-2026-12-23,ATAGY.IS,3,Düşüş beklentisi
-2026-12-23,SUNTK.IS,3,Düşüş beklentisi
-2026-12-23,EMKEL.IS,3,Düşüş beklentisi
-2026-12-23,KLRHO.IS,3,Düşüş beklentisi
-2026-12-23,A1CAP.IS,3,Düşüş beklentisi
-2026-12-23,BINBN.IS,3,Düşüş beklentisi
-2026-12-23,INVEO.IS,3,Düşüş beklentisi
-2026-12-23,GLRYH.IS,3,Düşüş beklentisi
-2026-12-23,DERHL.IS,2,Düşüş beklentisi
-2026-12-23,BULGS.IS,2,Düşüş beklentisi
-2026-12-23,SKBNK.IS,2,Düşüş beklentisi
-2026-12-23,HEDEF.IS,2,Düşüş beklentisi
-2026-12-23,ENDAE.IS,2,Düşüş beklentisi
-2026-12-23,KUYAS.IS,2,Düşüş beklentisi
-2026-12-23,BIGTK.IS,2,Düşüş beklentisi
-2026-12-23,ALKLC.IS,2,Düşüş beklentisi
-2026-12-23,PRZMA.IS,1,Düşüş beklentisi
-2026-12-23,MAGEN.IS,1,Düşüş beklentisi
-2026-12-23,LIDER.IS,1,Düşüş beklentisi
-2026-12-23,LYDHO.IS,1,Düşüş beklentisi
-2026-12-23,DURKN.IS,1,Düşüş beklentisi
-2026-12-23,PEKGY.IS,1,Düşüş beklentisi
-2026-12-23,GUNDG.IS,1,Düşüş beklentisi
-2026-12-23,ODINE.IS,1,Düşüş beklentisi
-2026-12-23,RALYH.IS,1,Düşüş beklentisi
-2026-12-23,UFUK.IS,0,Düşüş beklentisi
-2026-12-23,DSTKF.IS,0,Düşüş beklentisi
-2026-12-23,OZATD.IS,0,Düşüş beklentisi
-2026-12-23,IEYHO.IS,0,Düşüş beklentisi
+2026-12-23,DOCO.IS,60.0,Kararsız
+2026-12-23,ENERY.IS,60.0,Kararsız
+2026-12-23,AHGAZ.IS,60.0,Kararsız
+2026-12-23,BRSAN.IS,60.0,Kararsız
+2026-12-23,MPARK.IS,60.0,Kararsız
+2026-12-23,ENTRA.IS,59.0,Kararsız
+2026-12-23,GARAN.IS,59.0,Kararsız
+2026-12-23,BIMAS.IS,59.0,Kararsız
+2026-12-23,THYAO.IS,59.0,Kararsız
+2026-12-23,GMTAS.IS,59.0,Kararsız
+2026-12-23,TUPRS.IS,59.0,Kararsız
+2026-12-23,HKTM.IS,59.0,Kararsız
+2026-12-23,ASELS.IS,59.0,Kararsız
+2026-12-23,TAVHL.IS,59.0,Kararsız
+2026-12-23,ALARK.IS,58.0,Kararsız
+2026-12-23,ENJSA.IS,58.0,Kararsız
+2026-12-23,KRPLS.IS,58.0,Kararsız
+2026-12-23,TKFEN.IS,58.0,Kararsız
+2026-12-23,KLSYN.IS,58.0,Kararsız
+2026-12-23,KCHOL.IS,58.0,Kararsız
+2026-12-23,RYGYO.IS,58.0,Kararsız
+2026-12-23,EGPRO.IS,58.0,Kararsız
+2026-12-23,OZYSR.IS,57.0,Kararsız
+2026-12-23,AKSA.IS,57.0,Kararsız
+2026-12-23,TOASO.IS,57.0,Kararsız
+2026-12-23,PGSUS.IS,57.0,Kararsız
+2026-12-23,SANKO.IS,57.0,Kararsız
+2026-12-23,ALCAR.IS,57.0,Kararsız
+2026-12-23,ISDMR.IS,57.0,Kararsız
+2026-12-23,KRDMD.IS,57.0,Kararsız
+2026-12-23,RYSAS.IS,57.0,Kararsız
+2026-12-23,ULUFA.IS,56.0,Kararsız
+2026-12-23,EREGL.IS,56.0,Kararsız
+2026-12-23,TRGYO.IS,56.0,Kararsız
+2026-12-23,PCILT.IS,56.0,Kararsız
+2026-12-23,LIDFA.IS,56.0,Kararsız
+2026-12-23,ORGE.IS,56.0,Kararsız
+2026-12-23,RGYAS.IS,56.0,Kararsız
+2026-12-23,AGESA.IS,56.0,Kararsız
+2026-12-23,ARSAN.IS,56.0,Kararsız
+2026-12-23,ENKAI.IS,55.0,Kararsız
+2026-12-23,METRO.IS,55.0,Kararsız
+2026-12-23,YKBNK.IS,55.0,Kararsız
+2026-12-23,AVPGY.IS,55.0,Kararsız
+2026-12-23,AKFIS.IS,55.0,Kararsız
+2026-12-23,CIMSA.IS,55.0,Kararsız
+2026-12-23,OTKAR.IS,55.0,Kararsız
+2026-12-23,RNPOL.IS,55.0,Kararsız
+2026-12-23,INVES.IS,55.0,Kararsız
+2026-12-23,BRISA.IS,54.0,Kararsız
+2026-12-23,ANSGR.IS,54.0,Kararsız
+2026-12-23,EBEBK.IS,54.0,Kararsız
+2026-12-23,MHRGY.IS,54.0,Kararsız
+2026-12-23,SAHOL.IS,54.0,Kararsız
+2026-12-23,AFYON.IS,54.0,Kararsız
+2026-12-23,TCELL.IS,54.0,Kararsız
+2026-12-23,ISCTR.IS,54.0,Kararsız
+2026-12-23,ADGYO.IS,53.0,Kararsız
+2026-12-23,DEVA.IS,53.0,Kararsız
+2026-12-23,AYES.IS,53.0,Kararsız
+2026-12-23,GLYHO.IS,53.0,Kararsız
+2026-12-23,HALKB.IS,53.0,Kararsız
+2026-12-23,DOHOL.IS,53.0,Kararsız
+2026-12-23,HUNER.IS,53.0,Kararsız
+2026-12-23,ALBRK.IS,53.0,Kararsız
+2026-12-23,AVGYO.IS,53.0,Kararsız
+2026-12-23,EMNIS.IS,53.0,Kararsız
+2026-12-23,BAHKM.IS,52.0,Kararsız
+2026-12-23,EUKYO.IS,52.0,Kararsız
+2026-12-23,VAKBN.IS,52.0,Kararsız
+2026-12-23,HUBVC.IS,52.0,Kararsız
+2026-12-23,PKENT.IS,52.0,Kararsız
+2026-12-23,TCKRC.IS,52.0,Kararsız
+2026-12-23,KNFRT.IS,52.0,Kararsız
+2026-12-23,CLEBI.IS,52.0,Kararsız
+2026-12-23,VERUS.IS,51.0,Kararsız
+2026-12-23,TRMET.IS,51.0,Kararsız
+2026-12-23,KERVN.IS,51.0,Kararsız
+2026-12-23,LOGO.IS,51.0,Kararsız
+2026-12-23,KLYPV.IS,51.0,Kararsız
+2026-12-23,OYAKC.IS,51.0,Kararsız
+2026-12-23,KIMMR.IS,51.0,Kararsız
+2026-12-23,DZGYO.IS,51.0,Kararsız
+2026-12-23,TRCAS.IS,51.0,Kararsız
+2026-12-23,GSDHO.IS,50.0,Kararsız
+2026-12-23,AKBNK.IS,50.0,Kararsız
+2026-12-23,YGGYO.IS,50.0,Kararsız
+2026-12-23,USHOL.IS,50.0,Kararsız
+2026-12-23,DGNMO.IS,50.0,Kararsız
+2026-12-23,FROTO.IS,50.0,Kararsız
+2026-12-23,FORTE.IS,50.0,Kararsız
+2026-12-23,EGEGY.IS,50.0,Kararsız
+2026-12-23,FONET.IS,50.0,Kararsız
+2026-12-23,ZRGYO.IS,49.0,Kararsız
+2026-12-23,HRKET.IS,49.0,Kararsız
+2026-12-23,AEFES.IS,49.0,Kararsız
+2026-12-23,LMKDC.IS,49.0,Kararsız
+2026-12-23,YUNSA.IS,49.0,Kararsız
+2026-12-23,TABGD.IS,49.0,Kararsız
+2026-12-23,CMENT.IS,49.0,Kararsız
+2026-12-23,AKSGY.IS,49.0,Kararsız
+2026-12-23,PETUN.IS,49.0,Kararsız
+2026-12-23,GEDIK.IS,48.0,Kararsız
+2026-12-23,INDES.IS,48.0,Kararsız
+2026-12-23,BORSK.IS,48.0,Kararsız
+2026-12-23,MOBTL.IS,48.0,Kararsız
+2026-12-23,PETKM.IS,48.0,Kararsız
+2026-12-23,KCAER.IS,48.0,Kararsız
+2026-12-23,NTGAZ.IS,48.0,Kararsız
+2026-12-23,GWIND.IS,48.0,Kararsız
+2026-12-23,OZKGY.IS,47.0,Kararsız
+2026-12-23,AKFYE.IS,47.0,Kararsız
+2026-12-23,ASGYO.IS,47.0,Kararsız
+2026-12-23,AKMGY.IS,47.0,Kararsız
+2026-12-23,GLRMK.IS,47.0,Kararsız
+2026-12-23,EKGYO.IS,47.0,Kararsız
+2026-12-23,DMRGD.IS,47.0,Kararsız
+2026-12-23,TSKB.IS,47.0,Kararsız
+2026-12-23,BASCM.IS,47.0,Kararsız
+2026-12-23,BOBET.IS,46.0,Kararsız
+2026-12-23,KZGYO.IS,46.0,Kararsız
+2026-12-23,ISMEN.IS,46.0,Kararsız
+2026-12-23,AGHOL.IS,46.0,Kararsız
+2026-12-23,AGYO.IS,46.0,Kararsız
+2026-12-23,TURGG.IS,46.0,Kararsız
+2026-12-23,SMART.IS,46.0,Kararsız
+2026-12-23,OZSUB.IS,46.0,Kararsız
+2026-12-23,ANHYT.IS,46.0,Kararsız
+2026-12-23,ATATP.IS,45.0,Kararsız
+2026-12-23,AKCNS.IS,45.0,Kararsız
+2026-12-23,TBORG.IS,45.0,Kararsız
+2026-12-23,IZMDC.IS,45.0,Kararsız
+2026-12-23,TRALT.IS,45.0,Kararsız
+2026-12-23,PAGYO.IS,45.0,Kararsız
+2026-12-23,VERTU.IS,45.0,Kararsız
+2026-12-23,TTKOM.IS,45.0,Kararsız
+2026-12-23,BOSSA.IS,45.0,Kararsız
+2026-12-23,KRDMA.IS,44.0,Kararsız
+2026-12-23,PNSUT.IS,44.0,Kararsız
+2026-12-23,MGROS.IS,44.0,Kararsız
+2026-12-23,EYGYO.IS,44.0,Kararsız
+2026-12-23,EPLAS.IS,44.0,Kararsız
+2026-12-23,AYEN.IS,44.0,Kararsız
+2026-12-23,YBTAS.IS,44.0,Kararsız
+2026-12-23,ISYAT.IS,44.0,Kararsız
+2026-12-23,DNISI.IS,44.0,Kararsız
+2026-12-23,ULUUN.IS,43.0,Kararsız
+2026-12-23,EGGUB.IS,43.0,Kararsız
+2026-12-23,TRENJ.IS,43.0,Kararsız
+2026-12-23,MACKO.IS,43.0,Kararsız
+2026-12-23,SODSN.IS,43.0,Kararsız
+2026-12-23,BERA.IS,43.0,Kararsız
+2026-12-23,MNDRS.IS,43.0,Kararsız
+2026-12-23,SISE.IS,42.0,Kararsız
+2026-12-23,ATAKP.IS,42.0,Kararsız
+2026-12-23,OZGYO.IS,42.0,Kararsız
+2026-12-23,PENTA.IS,42.0,Kararsız
+2026-12-23,NUHCM.IS,42.0,Kararsız
+2026-12-23,RTALB.IS,42.0,Kararsız
+2026-12-23,MSGYO.IS,42.0,Kararsız
+2026-12-23,SOKM.IS,42.0,Kararsız
+2026-12-23,KONYA.IS,42.0,Kararsız
+2026-12-23,EFOR.IS,42.0,Kararsız
+2026-12-23,GARFA.IS,41.0,Kararsız
+2026-12-23,AKSEN.IS,41.0,Kararsız
+2026-12-23,GOLTS.IS,41.0,Kararsız
+2026-12-23,ERSU.IS,41.0,Kararsız
+2026-12-23,KRONT.IS,41.0,Kararsız
+2026-12-23,INTEK.IS,41.0,Kararsız
+2026-12-23,GSDDE.IS,41.0,Kararsız
+2026-12-23,BRKSN.IS,41.0,Kararsız
+2026-12-23,ASUZU.IS,41.0,Kararsız
+2026-12-23,VKGYO.IS,40.0,Kararsız
+2026-12-23,MARBL.IS,40.0,Kararsız
+2026-12-23,EGEEN.IS,40.0,Kararsız
+2026-12-23,SANFM.IS,40.0,Kararsız
+2026-12-23,ALTNY.IS,40.0,Kararsız
+2026-12-23,FLAP.IS,40.0,Kararsız
+2026-12-23,QNBTR.IS,40.0,Kararsız
+2026-12-23,AKENR.IS,40.0,Kararsız
+2026-12-23,SONME.IS,40.0,Kararsız
+2026-12-23,ALGYO.IS,39.0,Kararsız
+2026-12-23,ANGEN.IS,39.0,Kararsız
+2026-12-23,ISFIN.IS,39.0,Kararsız
+2026-12-23,KORDS.IS,39.0,Kararsız
+2026-12-23,DURDO.IS,39.0,Kararsız
+2026-12-23,BESLR.IS,39.0,Kararsız
+2026-12-23,BASGZ.IS,39.0,Kararsız
+2026-12-23,ORMA.IS,39.0,Kararsız
+2026-12-23,CATES.IS,38.0,Kararsız
+2026-12-23,ESCOM.IS,38.0,Kararsız
+2026-12-23,VAKFN.IS,38.0,Kararsız
+2026-12-23,TTRAK.IS,38.0,Kararsız
+2026-12-23,BMSTL.IS,38.0,Kararsız
+2026-12-23,DOAS.IS,38.0,Kararsız
+2026-12-23,BIOEN.IS,38.0,Kararsız
+2026-12-23,MEDTR.IS,38.0,Kararsız
+2026-12-23,MAALT.IS,38.0,Kararsız
+2026-12-23,CRFSA.IS,38.0,Kararsız
+2026-12-23,TNZTP.IS,37.0,Kararsız
+2026-12-23,HLGYO.IS,37.0,Kararsız
+2026-12-23,SAYAS.IS,37.0,Kararsız
+2026-12-23,ALKIM.IS,37.0,Kararsız
+2026-12-23,MIATK.IS,37.0,Kararsız
+2026-12-23,ARDYZ.IS,37.0,Kararsız
+2026-12-23,SAFKR.IS,37.0,Kararsız
+2026-12-23,AYDEM.IS,37.0,Kararsız
+2026-12-23,KLGYO.IS,36.0,Kararsız
+2026-12-23,BALAT.IS,36.0,Kararsız
+2026-12-23,VANGD.IS,36.0,Kararsız
+2026-12-23,AKFGY.IS,36.0,Kararsız
+2026-12-23,KUTPO.IS,36.0,Kararsız
+2026-12-23,VBTYZ.IS,36.0,Kararsız
+2026-12-23,AYCES.IS,36.0,Kararsız
+2026-12-23,EUYO.IS,36.0,Kararsız
+2026-12-23,MEPET.IS,35.0,Kararsız
+2026-12-23,GRSEL.IS,35.0,Kararsız
+2026-12-23,GUBRF.IS,35.0,Kararsız
+2026-12-23,DAGI.IS,35.0,Kararsız
+2026-12-23,MOGAN.IS,35.0,Kararsız
+2026-12-23,FMIZP.IS,35.0,Kararsız
+2026-12-23,MZHLD.IS,35.0,Kararsız
+2026-12-23,ATLAS.IS,35.0,Kararsız
+2026-12-23,NTHOL.IS,35.0,Kararsız
+2026-12-23,KENT.IS,35.0,Kararsız
+2026-12-23,IHLGM.IS,34.0,Kararsız
+2026-12-23,BLUME.IS,34.0,Kararsız
+2026-12-23,ISBIR.IS,34.0,Kararsız
+2026-12-23,MAKIM.IS,34.0,Kararsız
+2026-12-23,TUREX.IS,34.0,Kararsız
+2026-12-23,YEOTK.IS,34.0,Kararsız
+2026-12-23,HTTBT.IS,34.0,Kararsız
+2026-12-23,TGSAS.IS,34.0,Kararsız
+2026-12-23,ACSEL.IS,33.0,Kararsız
+2026-12-23,ARTMS.IS,33.0,Kararsız
+2026-12-23,KLKIM.IS,33.0,Kararsız
+2026-12-23,SELEC.IS,33.0,Kararsız
+2026-12-23,KOCMT.IS,33.0,Kararsız
+2026-12-23,MEGMT.IS,33.0,Kararsız
+2026-12-23,SRVGY.IS,33.0,Kararsız
+2026-12-23,MAVI.IS,33.0,Kararsız
+2026-12-23,OYAYO.IS,33.0,Kararsız
+2026-12-23,SEYKM.IS,32.0,Kararsız
+2026-12-23,SNGYO.IS,32.0,Kararsız
+2026-12-23,ULKER.IS,32.0,Kararsız
+2026-12-23,CEMZY.IS,32.0,Kararsız
+2026-12-23,PNLSN.IS,32.0,Kararsız
+2026-12-23,PRDGS.IS,32.0,Kararsız
+2026-12-23,MRGYO.IS,32.0,Kararsız
+2026-12-23,BEGYO.IS,32.0,Kararsız
+2026-12-23,NIBAS.IS,31.0,Kararsız
+2026-12-23,ATEKS.IS,31.0,Kararsız
+2026-12-23,CGCAM.IS,31.0,Kararsız
+2026-12-23,SUWEN.IS,31.0,Kararsız
+2026-12-23,GEREL.IS,31.0,Kararsız
+2026-12-23,AKGRT.IS,31.0,Kararsız
+2026-12-23,ECILC.IS,31.0,Kararsız
+2026-12-23,PLTUR.IS,31.0,Kararsız
+2026-12-23,DOGUB.IS,31.0,Kararsız
+2026-12-23,VESBE.IS,31.0,Kararsız
+2026-12-23,ARCLK.IS,30.0,Kararsız
+2026-12-23,BAYRK.IS,30.0,Kararsız
+2026-12-23,DOKTA.IS,30.0,Kararsız
+2026-12-23,BIENY.IS,30.0,Kararsız
+2026-12-23,KRDMB.IS,30.0,Düşüş beklentisi
+2026-12-23,DIRIT.IS,30.0,Düşüş beklentisi
+2026-12-23,RUBNS.IS,30.0,Düşüş beklentisi
+2026-12-23,IHEVA.IS,30.0,Düşüş beklentisi
+2026-12-23,PRKME.IS,29.0,Düşüş beklentisi
+2026-12-23,BRYAT.IS,29.0,Düşüş beklentisi
+2026-12-23,BRKO.IS,29.0,Düşüş beklentisi
+2026-12-23,CWENE.IS,29.0,Düşüş beklentisi
+2026-12-23,BANVT.IS,29.0,Düşüş beklentisi
+2026-12-23,HDFGS.IS,29.0,Düşüş beklentisi
+2026-12-23,ASTOR.IS,29.0,Düşüş beklentisi
+2026-12-23,KTLEV.IS,29.0,Düşüş beklentisi
+2026-12-23,YYLGD.IS,29.0,Düşüş beklentisi
+2026-12-23,VAKKO.IS,28.0,Düşüş beklentisi
+2026-12-23,GOZDE.IS,28.0,Düşüş beklentisi
+2026-12-23,ATSYH.IS,28.0,Düşüş beklentisi
+2026-12-23,KARSN.IS,28.0,Düşüş beklentisi
+2026-12-23,DESA.IS,28.0,Düşüş beklentisi
+2026-12-23,A1YEN.IS,28.0,Düşüş beklentisi
+2026-12-23,KLSER.IS,28.0,Düşüş beklentisi
+2026-12-23,SERNT.IS,28.0,Düşüş beklentisi
+2026-12-23,ISGSY.IS,28.0,Düşüş beklentisi
+2026-12-23,SEGYO.IS,27.0,Düşüş beklentisi
+2026-12-23,IHGZT.IS,27.0,Düşüş beklentisi
+2026-12-23,SARKY.IS,27.0,Düşüş beklentisi
+2026-12-23,KOTON.IS,27.0,Düşüş beklentisi
+2026-12-23,LKMNH.IS,27.0,Düşüş beklentisi
+2026-12-23,GEDZA.IS,27.0,Düşüş beklentisi
+2026-12-23,GOODY.IS,27.0,Düşüş beklentisi
+2026-12-23,EKSUN.IS,27.0,Düşüş beklentisi
+2026-12-23,BIGEN.IS,27.0,Düşüş beklentisi
+2026-12-23,MERIT.IS,26.0,Düşüş beklentisi
+2026-12-23,DOFER.IS,26.0,Düşüş beklentisi
+2026-12-23,CANTE.IS,26.0,Düşüş beklentisi
+2026-12-23,KOPOL.IS,26.0,Düşüş beklentisi
+2026-12-23,CASA.IS,26.0,Düşüş beklentisi
+2026-12-23,ONCSM.IS,26.0,Düşüş beklentisi
+2026-12-23,EUPWR.IS,26.0,Düşüş beklentisi
+2026-12-23,UNLU.IS,26.0,Düşüş beklentisi
+2026-12-23,OYLUM.IS,25.0,Düşüş beklentisi
+2026-12-23,CMBTN.IS,25.0,Düşüş beklentisi
+2026-12-23,KMPUR.IS,25.0,Düşüş beklentisi
+2026-12-23,ELITE.IS,25.0,Düşüş beklentisi
+2026-12-23,EDIP.IS,25.0,Düşüş beklentisi
+2026-12-23,ETYAT.IS,25.0,Düşüş beklentisi
+2026-12-23,KFEIN.IS,25.0,Düşüş beklentisi
+2026-12-23,GRNYO.IS,25.0,Düşüş beklentisi
+2026-12-23,CUSAN.IS,24.0,Düşüş beklentisi
+2026-12-23,KTSKR.IS,24.0,Düşüş beklentisi
+2026-12-23,INFO.IS,24.0,Düşüş beklentisi
+2026-12-23,NETAS.IS,24.0,Düşüş beklentisi
+2026-12-23,TSGYO.IS,24.0,Düşüş beklentisi
+2026-12-23,SANEL.IS,24.0,Düşüş beklentisi
+2026-12-23,PRKAB.IS,24.0,Düşüş beklentisi
+2026-12-23,ALFAS.IS,24.0,Düşüş beklentisi
+2026-12-23,KATMR.IS,24.0,Düşüş beklentisi
+2026-12-23,OZRDN.IS,24.0,Düşüş beklentisi
+2026-12-23,TKNSA.IS,23.0,Düşüş beklentisi
+2026-12-23,FZLGY.IS,23.0,Düşüş beklentisi
+2026-12-23,MRSHL.IS,23.0,Düşüş beklentisi
+2026-12-23,MTRYO.IS,23.0,Düşüş beklentisi
+2026-12-23,SUMAS.IS,23.0,Düşüş beklentisi
+2026-12-23,DENGE.IS,23.0,Düşüş beklentisi
+2026-12-23,PSGYO.IS,23.0,Düşüş beklentisi
+2026-12-23,ERCB.IS,23.0,Düşüş beklentisi
+2026-12-23,KRSTL.IS,23.0,Düşüş beklentisi
+2026-12-23,NUGYO.IS,22.0,Düşüş beklentisi
+2026-12-23,CONSE.IS,22.0,Düşüş beklentisi
+2026-12-23,ODAS.IS,22.0,Düşüş beklentisi
+2026-12-23,FADE.IS,22.0,Düşüş beklentisi
+2026-12-23,KARTN.IS,22.0,Düşüş beklentisi
+2026-12-23,TARKM.IS,22.0,Düşüş beklentisi
+2026-12-23,GENIL.IS,22.0,Düşüş beklentisi
+2026-12-23,IHLAS.IS,22.0,Düşüş beklentisi
+2026-12-23,QUAGR.IS,22.0,Düşüş beklentisi
+2026-12-23,GESAN.IS,21.0,Düşüş beklentisi
+2026-12-23,SILVR.IS,21.0,Düşüş beklentisi
+2026-12-23,YONGA.IS,21.0,Düşüş beklentisi
+2026-12-23,ISKPL.IS,21.0,Düşüş beklentisi
+2026-12-23,IHYAY.IS,21.0,Düşüş beklentisi
+2026-12-23,TLMAN.IS,21.0,Düşüş beklentisi
+2026-12-23,MARMR.IS,21.0,Düşüş beklentisi
+2026-12-23,SEGMN.IS,20.0,Düşüş beklentisi
+2026-12-23,PINSU.IS,20.0,Düşüş beklentisi
+2026-12-23,AHSGY.IS,20.0,Düşüş beklentisi
+2026-12-23,EKIZ.IS,20.0,Düşüş beklentisi
+2026-12-23,ICBCT.IS,20.0,Düşüş beklentisi
+2026-12-23,AVHOL.IS,20.0,Düşüş beklentisi
+2026-12-23,DERIM.IS,20.0,Düşüş beklentisi
+2026-12-23,ZOREN.IS,20.0,Düşüş beklentisi
+2026-12-23,KLMSN.IS,20.0,Düşüş beklentisi
+2026-12-23,ERBOS.IS,20.0,Düşüş beklentisi
+2026-12-23,OYYAT.IS,19.0,Düşüş beklentisi
+2026-12-23,BAGFS.IS,19.0,Düşüş beklentisi
+2026-12-23,JANTS.IS,19.0,Düşüş beklentisi
+2026-12-23,CEOEM.IS,19.0,Düşüş beklentisi
+2026-12-23,HOROZ.IS,19.0,Düşüş beklentisi
+2026-12-23,TRILC.IS,19.0,Düşüş beklentisi
+2026-12-23,VESTL.IS,19.0,Düşüş beklentisi
+2026-12-23,LRSHO.IS,19.0,Düşüş beklentisi
+2026-12-23,INTEM.IS,19.0,Düşüş beklentisi
+2026-12-23,KUVVA.IS,18.0,Düşüş beklentisi
+2026-12-23,BIZIM.IS,18.0,Düşüş beklentisi
+2026-12-23,MOPAS.IS,18.0,Düşüş beklentisi
+2026-12-23,PAMEL.IS,18.0,Düşüş beklentisi
+2026-12-23,YIGIT.IS,18.0,Düşüş beklentisi
+2026-12-23,CEMTS.IS,18.0,Düşüş beklentisi
+2026-12-23,IZENR.IS,18.0,Düşüş beklentisi
+2026-12-23,SAMAT.IS,18.0,Düşüş beklentisi
+2026-12-23,LUKSK.IS,18.0,Düşüş beklentisi
+2026-12-23,RODRG.IS,17.0,Düşüş beklentisi
+2026-12-23,SOKE.IS,17.0,Düşüş beklentisi
+2026-12-23,GLCVY.IS,17.0,Düşüş beklentisi
+2026-12-23,ULUSE.IS,17.0,Düşüş beklentisi
+2026-12-23,ISSEN.IS,17.0,Düşüş beklentisi
+2026-12-23,BALSU.IS,17.0,Düşüş beklentisi
+2026-12-23,AKSUE.IS,17.0,Düşüş beklentisi
+2026-12-23,PASEU.IS,17.0,Düşüş beklentisi
+2026-12-23,AVTUR.IS,17.0,Düşüş beklentisi
+2026-12-23,PSDTC.IS,16.0,Düşüş beklentisi
+2026-12-23,ECZYT.IS,16.0,Düşüş beklentisi
+2026-12-23,INGRM.IS,16.0,Düşüş beklentisi
+2026-12-23,OBASE.IS,16.0,Düşüş beklentisi
+2026-12-23,GENTS.IS,16.0,Düşüş beklentisi
+2026-12-23,ULAS.IS,16.0,Düşüş beklentisi
+2026-12-23,KSTUR.IS,16.0,Düşüş beklentisi
+2026-12-23,ADESE.IS,16.0,Düşüş beklentisi
+2026-12-23,VKING.IS,16.0,Düşüş beklentisi
+2026-12-23,OBAMS.IS,15.0,Düşüş beklentisi
+2026-12-23,OFSYM.IS,15.0,Düşüş beklentisi
+2026-12-23,ARASE.IS,15.0,Düşüş beklentisi
+2026-12-23,BVSAN.IS,15.0,Düşüş beklentisi
+2026-12-23,LILAK.IS,15.0,Düşüş beklentisi
+2026-12-23,GLBMD.IS,15.0,Düşüş beklentisi
+2026-12-23,TURSG.IS,15.0,Düşüş beklentisi
+2026-12-23,HURGZ.IS,15.0,Düşüş beklentisi
+2026-12-23,YYAPI.IS,14.0,Düşüş beklentisi
+2026-12-23,PARSN.IS,14.0,Düşüş beklentisi
+2026-12-23,LINK.IS,14.0,Düşüş beklentisi
+2026-12-23,YATAS.IS,14.0,Düşüş beklentisi
+2026-12-23,PAPIL.IS,14.0,Düşüş beklentisi
+2026-12-23,OTTO.IS,14.0,Düşüş beklentisi
+2026-12-23,ICUGS.IS,14.0,Düşüş beklentisi
+2026-12-23,BLCYT.IS,14.0,Düşüş beklentisi
+2026-12-23,HATSN.IS,14.0,Düşüş beklentisi
+2026-12-23,VKFYO.IS,13.0,Düşüş beklentisi
+2026-12-23,MERCN.IS,13.0,Düşüş beklentisi
+2026-12-23,AGROT.IS,13.0,Düşüş beklentisi
+2026-12-23,DGATE.IS,13.0,Düşüş beklentisi
+2026-12-23,BURCE.IS,13.0,Düşüş beklentisi
+2026-12-23,TATEN.IS,13.0,Düşüş beklentisi
+2026-12-23,DYOBY.IS,13.0,Düşüş beklentisi
+2026-12-23,SKYLP.IS,13.0,Düşüş beklentisi
+2026-12-23,IMASM.IS,12.0,Düşüş beklentisi
+2026-12-23,ARENA.IS,12.0,Düşüş beklentisi
+2026-12-23,COSMO.IS,12.0,Düşüş beklentisi
+2026-12-23,EUHOL.IS,12.0,Düşüş beklentisi
+2026-12-23,BRLSM.IS,12.0,Düşüş beklentisi
+2026-12-23,VRGYO.IS,12.0,Düşüş beklentisi
+2026-12-23,PENGD.IS,12.0,Düşüş beklentisi
+2026-12-23,POLTK.IS,12.0,Düşüş beklentisi
+2026-12-23,BORLS.IS,12.0,Düşüş beklentisi
+2026-12-23,ESCAR.IS,12.0,Düşüş beklentisi
+2026-12-23,BTCIM.IS,11.0,Düşüş beklentisi
+2026-12-23,ALCTL.IS,11.0,Düşüş beklentisi
+2026-12-23,YESIL.IS,11.0,Düşüş beklentisi
+2026-12-23,ISGYO.IS,11.0,Düşüş beklentisi
+2026-12-23,YAPRK.IS,11.0,Düşüş beklentisi
+2026-12-23,VSNMD.IS,11.0,Düşüş beklentisi
+2026-12-23,DGGYO.IS,11.0,Düşüş beklentisi
+2026-12-23,TEKTU.IS,11.0,Düşüş beklentisi
+2026-12-23,TMPOL.IS,10.0,Düşüş beklentisi
+2026-12-23,ENSRI.IS,10.0,Düşüş beklentisi
+2026-12-23,SNICA.IS,10.0,Düşüş beklentisi
+2026-12-23,BEYAZ.IS,10.0,Düşüş beklentisi
+2026-12-23,ONRYT.IS,10.0,Düşüş beklentisi
+2026-12-23,EDATA.IS,10.0,Düşüş beklentisi
+2026-12-23,ANELE.IS,10.0,Düşüş beklentisi
+2026-12-23,CEMAS.IS,10.0,Düşüş beklentisi
+2026-12-23,KRVGD.IS,10.0,Düşüş beklentisi
+2026-12-23,KZBGY.IS,9.0,Düşüş beklentisi
+2026-12-23,KAREL.IS,9.0,Düşüş beklentisi
+2026-12-23,SURGY.IS,9.0,Düşüş beklentisi
+2026-12-23,TMSN.IS,9.0,Düşüş beklentisi
+2026-12-23,DESPC.IS,9.0,Düşüş beklentisi
+2026-12-23,DOFRB.IS,9.0,Düşüş beklentisi
+2026-12-23,BYDNR.IS,9.0,Düşüş beklentisi
+2026-12-23,AVOD.IS,8.0,Düşüş beklentisi
+2026-12-23,SKYMD.IS,8.0,Düşüş beklentisi
+2026-12-23,DCTTR.IS,8.0,Düşüş beklentisi
+2026-12-23,PATEK.IS,8.0,Düşüş beklentisi
+2026-12-23,GOKNR.IS,8.0,Düşüş beklentisi
+2026-12-23,AZTEK.IS,8.0,Düşüş beklentisi
+2026-12-23,YAYLA.IS,8.0,Düşüş beklentisi
+2026-12-23,IZINV.IS,8.0,Düşüş beklentisi
+2026-12-23,ESEN.IS,8.0,Düşüş beklentisi
+2026-12-23,ZEDUR.IS,8.0,Düşüş beklentisi
+2026-12-23,KONKA.IS,8.0,Düşüş beklentisi
+2026-12-23,CRDFA.IS,7.0,Düşüş beklentisi
+2026-12-23,GIPTA.IS,7.0,Düşüş beklentisi
+2026-12-23,OSTIM.IS,7.0,Düşüş beklentisi
+2026-12-23,BINHO.IS,7.0,Düşüş beklentisi
+2026-12-23,BMSCH.IS,7.0,Düşüş beklentisi
+2026-12-23,MTRKS.IS,7.0,Düşüş beklentisi
+2026-12-23,BRKVY.IS,7.0,Düşüş beklentisi
+2026-12-23,SMRTG.IS,7.0,Düşüş beklentisi
+2026-12-23,MAKTK.IS,6.0,Düşüş beklentisi
+2026-12-23,DAPGM.IS,6.0,Düşüş beklentisi
+2026-12-23,REEDR.IS,6.0,Düşüş beklentisi
+2026-12-23,SDTTR.IS,6.0,Düşüş beklentisi
+2026-12-23,BIGCH.IS,6.0,Düşüş beklentisi
+2026-12-23,BURVA.IS,6.0,Düşüş beklentisi
+2026-12-23,HATEK.IS,6.0,Düşüş beklentisi
+2026-12-23,LYDYE.IS,6.0,Düşüş beklentisi
+2026-12-23,GATEG.IS,6.0,Düşüş beklentisi
+2026-12-23,GZNMI.IS,5.0,Düşüş beklentisi
+2026-12-23,EGEPO.IS,5.0,Düşüş beklentisi
+2026-12-23,GRTHO.IS,5.0,Düşüş beklentisi
+2026-12-23,KAYSE.IS,5.0,Düşüş beklentisi
+2026-12-23,MEKAG.IS,5.0,Düşüş beklentisi
+2026-12-23,RAYSG.IS,5.0,Düşüş beklentisi
+2026-12-23,ALKA.IS,5.0,Düşüş beklentisi
+2026-12-23,BARMA.IS,5.0,Düşüş beklentisi
+2026-12-23,KAPLM.IS,5.0,Düşüş beklentisi
+2026-12-23,MMCAS.IS,4.0,Düşüş beklentisi
+2026-12-23,SASA.IS,4.0,Düşüş beklentisi
+2026-12-23,BUCIM.IS,4.0,Düşüş beklentisi
+2026-12-23,TDGYO.IS,4.0,Düşüş beklentisi
+2026-12-23,ARMGD.IS,4.0,Düşüş beklentisi
+2026-12-23,TEZOL.IS,4.0,Düşüş beklentisi
+2026-12-23,SMRVA.IS,4.0,Düşüş beklentisi
+2026-12-23,IHAAS.IS,4.0,Düşüş beklentisi
+2026-12-23,ALVES.IS,4.0,Düşüş beklentisi
+2026-12-23,EKOS.IS,3.0,Düşüş beklentisi
+2026-12-23,ATAGY.IS,3.0,Düşüş beklentisi
+2026-12-23,SUNTK.IS,3.0,Düşüş beklentisi
+2026-12-23,EMKEL.IS,3.0,Düşüş beklentisi
+2026-12-23,KLRHO.IS,3.0,Düşüş beklentisi
+2026-12-23,A1CAP.IS,3.0,Düşüş beklentisi
+2026-12-23,BINBN.IS,3.0,Düşüş beklentisi
+2026-12-23,INVEO.IS,3.0,Düşüş beklentisi
+2026-12-23,GLRYH.IS,3.0,Düşüş beklentisi
+2026-12-23,DERHL.IS,2.0,Düşüş beklentisi
+2026-12-23,BULGS.IS,2.0,Düşüş beklentisi
+2026-12-23,SKBNK.IS,2.0,Düşüş beklentisi
+2026-12-23,HEDEF.IS,2.0,Düşüş beklentisi
+2026-12-23,ENDAE.IS,2.0,Düşüş beklentisi
+2026-12-23,KUYAS.IS,2.0,Düşüş beklentisi
+2026-12-23,BIGTK.IS,2.0,Düşüş beklentisi
+2026-12-23,ALKLC.IS,2.0,Düşüş beklentisi
+2026-12-23,PRZMA.IS,1.0,Düşüş beklentisi
+2026-12-23,MAGEN.IS,1.0,Düşüş beklentisi
+2026-12-23,LIDER.IS,1.0,Düşüş beklentisi
+2026-12-23,LYDHO.IS,1.0,Düşüş beklentisi
+2026-12-23,DURKN.IS,1.0,Düşüş beklentisi
+2026-12-23,PEKGY.IS,1.0,Düşüş beklentisi
+2026-12-23,GUNDG.IS,1.0,Düşüş beklentisi
+2026-12-23,ODINE.IS,1.0,Düşüş beklentisi
+2026-12-23,RALYH.IS,1.0,Düşüş beklentisi
+2026-12-23,UFUK.IS,0.0,Düşüş beklentisi
+2026-12-23,DSTKF.IS,0.0,Düşüş beklentisi
+2026-12-23,OZATD.IS,0.0,Düşüş beklentisi
+2026-12-23,IEYHO.IS,0.0,Düşüş beklentisi
+2026-12-22,DOCO.IS,60.0,Neutral
+2026-12-22,BRSAN.IS,59.9,Neutral
+2026-12-22,ENERY.IS,59.8,Neutral
+2026-12-22,ENTRA.IS,59.6,Neutral
+2026-12-22,GARAN.IS,59.6,Neutral
+2026-12-22,THYAO.IS,59.4,Neutral
+2026-12-22,MPARK.IS,59.3,Neutral
+2026-12-22,AHGAZ.IS,59.2,Neutral
+2026-12-22,OZYSR.IS,59.1,Neutral
+2026-12-22,TUPRS.IS,59.0,Neutral
+2026-12-22,BIMAS.IS,58.9,Neutral
+2026-12-22,ALARK.IS,58.7,Neutral
+2026-12-22,TOASO.IS,58.6,Neutral
+2026-12-22,GMTAS.IS,58.6,Neutral
+2026-12-22,HKTM.IS,58.4,Neutral
+2026-12-22,TKFEN.IS,58.3,Neutral
+2026-12-22,ASELS.IS,58.2,Neutral
+2026-12-22,EGPRO.IS,58.1,Neutral
+2026-12-22,KCHOL.IS,58.0,Neutral
+2026-12-22,TAVHL.IS,57.8,Neutral
+2026-12-22,PGSUS.IS,57.8,Neutral
+2026-12-22,AKSA.IS,57.6,Neutral
+2026-12-22,ENJSA.IS,57.5,Neutral
+2026-12-22,KLSYN.IS,57.4,Neutral
+2026-12-22,RNPOL.IS,57.3,Neutral
+2026-12-22,SANKO.IS,57.2,Neutral
+2026-12-22,TRGYO.IS,57.0,Neutral
+2026-12-22,AVPGY.IS,56.9,Neutral
+2026-12-22,CIMSA.IS,56.8,Neutral
+2026-12-22,METRO.IS,56.7,Neutral
+2026-12-22,KRDMD.IS,56.5,Neutral
+2026-12-22,RYGYO.IS,56.5,Neutral
+2026-12-22,RYSAS.IS,56.4,Neutral
+2026-12-22,RGYAS.IS,56.2,Neutral
+2026-12-22,HRKET.IS,56.1,Neutral
+2026-12-22,EREGL.IS,56.0,Neutral
+2026-12-22,INVES.IS,55.8,Neutral
+2026-12-22,KRPLS.IS,55.8,Neutral
+2026-12-22,ULUFA.IS,55.7,Neutral
+2026-12-22,LIDFA.IS,55.6,Neutral
+2026-12-22,AKFIS.IS,55.4,Neutral
+2026-12-22,AGESA.IS,55.3,Neutral
+2026-12-22,ORGE.IS,55.2,Neutral
+2026-12-22,VERUS.IS,55.1,Neutral
+2026-12-22,ENKAI.IS,55.0,Neutral
+2026-12-22,ARSAN.IS,54.8,Neutral
+2026-12-22,BRISA.IS,54.8,Neutral
+2026-12-22,MHRGY.IS,54.6,Neutral
+2026-12-22,EMNIS.IS,54.5,Neutral
+2026-12-22,CMENT.IS,54.4,Neutral
+2026-12-22,YKBNK.IS,54.3,Neutral
+2026-12-22,AFYON.IS,54.2,Neutral
+2026-12-22,SAHOL.IS,54.1,Neutral
+2026-12-22,ALCAR.IS,54.0,Neutral
+2026-12-22,OTKAR.IS,53.9,Neutral
+2026-12-22,TCKRC.IS,53.7,Neutral
+2026-12-22,PKENT.IS,53.6,Neutral
+2026-12-22,HUBVC.IS,53.5,Neutral
+2026-12-22,BAHKM.IS,53.3,Neutral
+2026-12-22,HUNER.IS,53.3,Neutral
+2026-12-22,EBEBK.IS,53.1,Neutral
+2026-12-22,AVGYO.IS,53.1,Neutral
+2026-12-22,ISCTR.IS,52.9,Neutral
+2026-12-22,PCILT.IS,52.8,Neutral
+2026-12-22,ISDMR.IS,52.8,Neutral
+2026-12-22,GLYHO.IS,52.6,Neutral
+2026-12-22,ANSGR.IS,52.5,Neutral
+2026-12-22,DEVA.IS,52.4,Neutral
+2026-12-22,YGGYO.IS,52.3,Neutral
+2026-12-22,KLYPV.IS,52.1,Neutral
+2026-12-22,KERVN.IS,52.1,Neutral
+2026-12-22,OYAKC.IS,51.9,Neutral
+2026-12-22,LMKDC.IS,51.7,Neutral
+2026-12-22,TCELL.IS,51.7,Neutral
+2026-12-22,CLEBI.IS,51.7,Neutral
+2026-12-22,EUKYO.IS,51.5,Neutral
+2026-12-22,TRMET.IS,51.3,Neutral
+2026-12-22,ALBRK.IS,51.2,Neutral
+2026-12-22,KIMMR.IS,51.1,Neutral
+2026-12-22,HALKB.IS,51.0,Neutral
+2026-12-22,AYES.IS,50.9,Neutral
+2026-12-22,ADGYO.IS,50.8,Neutral
+2026-12-22,ZRGYO.IS,50.7,Neutral
+2026-12-22,AKBNK.IS,50.6,Neutral
+2026-12-22,VAKBN.IS,50.4,Neutral
+2026-12-22,DOHOL.IS,50.3,Neutral
+2026-12-22,LOGO.IS,50.3,Neutral
+2026-12-22,BASCM.IS,50.1,Neutral
+2026-12-22,AGYO.IS,49.9,Neutral
+2026-12-22,AEFES.IS,49.9,Neutral
+2026-12-22,FROTO.IS,49.9,Neutral
+2026-12-22,EGEGY.IS,49.6,Neutral
+2026-12-22,AKMGY.IS,49.5,Neutral
+2026-12-22,DZGYO.IS,49.4,Neutral
+2026-12-22,AKFYE.IS,49.2,Neutral
+2026-12-22,MACKO.IS,49.2,Neutral
+2026-12-22,SMART.IS,49.1,Neutral
+2026-12-22,NTGAZ.IS,49.0,Neutral
+2026-12-22,AKSGY.IS,48.8,Neutral
+2026-12-22,DGNMO.IS,48.7,Neutral
+2026-12-22,FONET.IS,48.4,Neutral
+2026-12-22,OZKGY.IS,48.4,Neutral
+2026-12-22,OZSUB.IS,48.4,Neutral
+2026-12-22,INDES.IS,48.4,Neutral
+2026-12-22,FORTE.IS,48.2,Neutral
+2026-12-22,TRCAS.IS,48.0,Neutral
+2026-12-22,PETUN.IS,47.9,Neutral
+2026-12-22,EKGYO.IS,47.8,Neutral
+2026-12-22,GSDHO.IS,47.7,Neutral
+2026-12-22,TABGD.IS,47.6,Neutral
+2026-12-22,TURGG.IS,47.5,Neutral
+2026-12-22,BORSK.IS,47.4,Neutral
+2026-12-22,EPLAS.IS,47.2,Neutral
+2026-12-22,GLRMK.IS,47.1,Neutral
+2026-12-22,PAGYO.IS,47.1,Neutral
+2026-12-22,KCAER.IS,46.9,Neutral
+2026-12-22,KZGYO.IS,46.8,Neutral
+2026-12-22,PETKM.IS,46.7,Neutral
+2026-12-22,MSGYO.IS,46.6,Neutral
+2026-12-22,GWIND.IS,46.5,Neutral
+2026-12-22,GEDIK.IS,46.3,Neutral
+2026-12-22,SISE.IS,46.2,Neutral
+2026-12-22,ASGYO.IS,46.1,Neutral
+2026-12-22,KNFRT.IS,45.9,Neutral
+2026-12-22,TRENJ.IS,45.9,Neutral
+2026-12-22,AKSEN.IS,45.8,Neutral
+2026-12-22,TBORG.IS,45.6,Neutral
+2026-12-22,AKCNS.IS,45.6,Neutral
+2026-12-22,VERTU.IS,45.4,Neutral
+2026-12-22,FLAP.IS,45.3,Neutral
+2026-12-22,BOBET.IS,45.2,Neutral
+2026-12-22,YUNSA.IS,45.1,Neutral
+2026-12-22,AGHOL.IS,44.9,Neutral
+2026-12-22,TSKB.IS,44.9,Neutral
+2026-12-22,QNBTR.IS,44.7,Neutral
+2026-12-22,MOBTL.IS,44.6,Neutral
+2026-12-22,TRALT.IS,44.5,Neutral
+2026-12-22,EGGUB.IS,44.4,Neutral
+2026-12-22,IZMDC.IS,44.3,Neutral
+2026-12-22,KRDMA.IS,44.2,Neutral
+2026-12-22,USHOL.IS,44.1,Neutral
+2026-12-22,PNSUT.IS,43.9,Neutral
+2026-12-22,MNDRS.IS,43.8,Neutral
+2026-12-22,ISMEN.IS,43.7,Neutral
+2026-12-22,MGROS.IS,43.6,Neutral
+2026-12-22,ERSU.IS,43.5,Neutral
+2026-12-22,INTEK.IS,43.4,Neutral
+2026-12-22,GARFA.IS,43.3,Neutral
+2026-12-22,BOSSA.IS,43.1,Neutral
+2026-12-22,PENTA.IS,43.0,Neutral
+2026-12-22,RTALB.IS,42.9,Neutral
+2026-12-22,AKFGY.IS,42.8,Neutral
+2026-12-22,EYGYO.IS,42.8,Neutral
+2026-12-22,OZGYO.IS,42.6,Neutral
+2026-12-22,MAALT.IS,42.4,Neutral
+2026-12-22,CRFSA.IS,42.4,Neutral
+2026-12-22,BALAT.IS,42.4,Neutral
+2026-12-22,TTKOM.IS,42.1,Neutral
+2026-12-22,SOKM.IS,42.0,Neutral
+2026-12-22,ULUUN.IS,41.9,Neutral
+2026-12-22,ATATP.IS,41.8,Neutral
+2026-12-22,TNZTP.IS,41.7,Neutral
+2026-12-22,KRONT.IS,41.6,Neutral
+2026-12-22,ATAKP.IS,41.4,Neutral
+2026-12-22,BERA.IS,41.3,Neutral
+2026-12-22,SODSN.IS,41.2,Neutral
+2026-12-22,VKGYO.IS,41.1,Neutral
+2026-12-22,ISGSY.IS,41.0,Neutral
+2026-12-22,GSDDE.IS,40.9,Neutral
+2026-12-22,ASUZU.IS,40.8,Neutral
+2026-12-22,ISYAT.IS,40.6,Neutral
+2026-12-22,ANHYT.IS,40.5,Neutral
+2026-12-22,DNISI.IS,40.4,Neutral
+2026-12-22,KONYA.IS,40.3,Neutral
+2026-12-22,AYEN.IS,40.2,Neutral
+2026-12-22,SAYAS.IS,40.1,Neutral
+2026-12-22,YBTAS.IS,40.0,Neutral
+2026-12-22,EGEEN.IS,39.8,Neutral
+2026-12-22,NUHCM.IS,39.7,Neutral
+2026-12-22,SONME.IS,39.6,Neutral
+2026-12-22,DMRGD.IS,39.5,Neutral
+2026-12-22,BRKSN.IS,39.4,Neutral
+2026-12-22,BANVT.IS,39.3,Neutral
+2026-12-22,GOLTS.IS,39.2,Neutral
+2026-12-22,BEGYO.IS,39.1,Neutral
+2026-12-22,VBTYZ.IS,38.9,Neutral
+2026-12-22,MAKIM.IS,38.8,Neutral
+2026-12-22,ISFIN.IS,38.8,Neutral
+2026-12-22,MEDTR.IS,38.6,Neutral
+2026-12-22,SANFM.IS,38.4,Neutral
+2026-12-22,BESLR.IS,38.4,Neutral
+2026-12-22,CATES.IS,38.3,Neutral
+2026-12-22,VAKFN.IS,38.1,Neutral
+2026-12-22,ALGYO.IS,38.0,Neutral
+2026-12-22,PNLSN.IS,37.9,Neutral
+2026-12-22,HLGYO.IS,37.7,Neutral
+2026-12-22,BMSTL.IS,37.7,Neutral
+2026-12-22,EFOR.IS,37.6,Neutral
+2026-12-22,DOAS.IS,37.5,Neutral
+2026-12-22,KORDS.IS,37.3,Neutral
+2026-12-22,ANGEN.IS,37.2,Neutral
+2026-12-22,SAFKR.IS,37.2,Neutral
+2026-12-22,FMIZP.IS,37.0,Neutral
+2026-12-22,BIOEN.IS,36.9,Neutral
+2026-12-22,NTHOL.IS,36.8,Neutral
+2026-12-22,YEOTK.IS,36.6,Neutral
+2026-12-22,GUBRF.IS,36.6,Neutral
+2026-12-22,DURDO.IS,36.4,Neutral
+2026-12-22,ISBIR.IS,36.3,Neutral
+2026-12-22,BLUME.IS,36.3,Neutral
+2026-12-22,KOCMT.IS,36.1,Neutral
+2026-12-22,VANGD.IS,36.0,Neutral
+2026-12-22,MIATK.IS,35.7,Neutral
+2026-12-22,ACSEL.IS,35.7,Neutral
+2026-12-22,ESCOM.IS,35.7,Neutral
+2026-12-22,TGSAS.IS,35.5,Neutral
+2026-12-22,KLGYO.IS,35.4,Neutral
+2026-12-22,AKENR.IS,35.2,Neutral
+2026-12-22,EUYO.IS,35.2,Neutral
+2026-12-22,KUTPO.IS,35.1,Neutral
+2026-12-22,ORMA.IS,35.0,Neutral
+2026-12-22,ATLAS.IS,34.8,Neutral
+2026-12-22,ARDYZ.IS,34.7,Neutral
+2026-12-22,DAGI.IS,34.6,Neutral
+2026-12-22,MEGMT.IS,34.5,Neutral
+2026-12-22,AYCES.IS,34.4,Neutral
+2026-12-22,ALKIM.IS,34.3,Neutral
+2026-12-22,ULKER.IS,34.2,Neutral
+2026-12-22,MOGAN.IS,34.0,Neutral
+2026-12-22,BIENY.IS,33.9,Neutral
+2026-12-22,ISGYO.IS,33.8,Neutral
+2026-12-22,MRGYO.IS,33.7,Neutral
+2026-12-22,IHEVA.IS,33.6,Neutral
+2026-12-22,VAKKO.IS,33.5,Neutral
+2026-12-22,ALTNY.IS,33.4,Neutral
+2026-12-22,ATSYH.IS,33.2,Neutral
+2026-12-22,GOZDE.IS,33.2,Neutral
+2026-12-22,SUWEN.IS,32.8,Neutral
+2026-12-22,MARBL.IS,32.8,Neutral
+2026-12-22,OYLUM.IS,32.8,Neutral
+2026-12-22,BAYRK.IS,32.8,Neutral
+2026-12-22,SELEC.IS,32.8,Neutral
+2026-12-22,PRDGS.IS,32.4,Neutral
+2026-12-22,ISSEN.IS,32.2,Neutral
+2026-12-22,CEMZY.IS,32.2,Neutral
+2026-12-22,IHLGM.IS,32.2,Neutral
+2026-12-22,SRVGY.IS,32.0,Neutral
+2026-12-22,BRKO.IS,31.9,Neutral
+2026-12-22,CGCAM.IS,31.7,Neutral
+2026-12-22,ARTMS.IS,31.7,Neutral
+2026-12-22,AYDEM.IS,31.5,Neutral
+2026-12-22,MEPET.IS,31.4,Neutral
+2026-12-22,ARCLK.IS,31.3,Neutral
+2026-12-22,AKGRT.IS,31.3,Neutral
+2026-12-22,SEYKM.IS,31.0,Neutral
+2026-12-22,HTTBT.IS,31.0,Neutral
+2026-12-22,MARMR.IS,30.9,Neutral
+2026-12-22,KARSN.IS,30.7,Neutral
+2026-12-22,SERNT.IS,30.6,Neutral
+2026-12-22,TKNSA.IS,30.5,Neutral
+2026-12-22,ASTOR.IS,30.4,Neutral
+2026-12-22,TUREX.IS,30.3,Neutral
+2026-12-22,A1YEN.IS,30.2,Neutral
+2026-12-22,GEREL.IS,30.1,Neutral
+2026-12-22,SNGYO.IS,29.9,Weak
+2026-12-22,DESA.IS,29.8,Weak
+2026-12-22,KRDMB.IS,29.7,Weak
+2026-12-22,GEDZA.IS,29.6,Weak
+2026-12-22,IHGZT.IS,29.5,Weak
+2026-12-22,OYAYO.IS,29.4,Weak
+2026-12-22,MAVI.IS,29.3,Weak
+2026-12-22,SARKY.IS,29.1,Weak
+2026-12-22,PRKME.IS,28.9,Weak
+2026-12-22,BASGZ.IS,28.9,Weak
+2026-12-22,BIGEN.IS,28.9,Weak
+2026-12-22,DIRIT.IS,28.7,Weak
+2026-12-22,JANTS.IS,28.6,Weak
+2026-12-22,INTEM.IS,28.5,Weak
+2026-12-22,KENT.IS,28.3,Weak
+2026-12-22,IHYAY.IS,28.2,Weak
+2026-12-22,YAPRK.IS,28.1,Weak
+2026-12-22,ECILC.IS,28.0,Weak
+2026-12-22,UNLU.IS,27.8,Weak
+2026-12-22,NIBAS.IS,27.8,Weak
+2026-12-22,TRILC.IS,27.7,Weak
+2026-12-22,TTRAK.IS,27.6,Weak
+2026-12-22,CMBTN.IS,27.4,Weak
+2026-12-22,CUSAN.IS,27.3,Weak
+2026-12-22,KOPOL.IS,27.3,Weak
+2026-12-22,MZHLD.IS,27.1,Weak
+2026-12-22,ONCSM.IS,27.0,Weak
+2026-12-22,VESBE.IS,26.9,Weak
+2026-12-22,KOTON.IS,26.7,Weak
+2026-12-22,CANTE.IS,26.7,Weak
+2026-12-22,LKMNH.IS,26.5,Weak
+2026-12-22,GOODY.IS,26.3,Weak
+2026-12-22,HDFGS.IS,26.3,Weak
+2026-12-22,GRSEL.IS,26.3,Weak
+2026-12-22,DOGUB.IS,26.0,Weak
+2026-12-22,KTLEV.IS,26.0,Weak
+2026-12-22,LILAK.IS,25.7,Weak
+2026-12-22,FADE.IS,25.7,Weak
+2026-12-22,PLTUR.IS,25.7,Weak
+2026-12-22,KLSER.IS,25.5,Weak
+2026-12-22,MRSHL.IS,25.4,Weak
+2026-12-22,SUMAS.IS,25.3,Weak
+2026-12-22,EKSUN.IS,25.2,Weak
+2026-12-22,ETYAT.IS,25.0,Weak
+2026-12-22,KATMR.IS,24.9,Weak
+2026-12-22,SANEL.IS,24.8,Weak
+2026-12-22,EDIP.IS,24.7,Weak
+2026-12-22,MERIT.IS,24.6,Weak
+2026-12-22,NUGYO.IS,24.5,Weak
+2026-12-22,MTRYO.IS,24.3,Weak
+2026-12-22,YONGA.IS,24.3,Weak
+2026-12-22,IHLAS.IS,24.1,Weak
+2026-12-22,EKIZ.IS,24.0,Weak
+2026-12-22,SILVR.IS,23.9,Weak
+2026-12-22,KFEIN.IS,23.7,Weak
+2026-12-22,EUPWR.IS,23.7,Weak
+2026-12-22,ICBCT.IS,23.6,Weak
+2026-12-22,CASA.IS,23.4,Weak
+2026-12-22,TARKM.IS,23.4,Weak
+2026-12-22,OYYAT.IS,23.2,Weak
+2026-12-22,GESAN.IS,23.1,Weak
+2026-12-22,OZRDN.IS,23.0,Weak
+2026-12-22,AVHOL.IS,22.8,Weak
+2026-12-22,DERIM.IS,22.8,Weak
+2026-12-22,ALFAS.IS,22.8,Weak
+2026-12-22,ERCB.IS,22.5,Weak
+2026-12-22,BIZIM.IS,22.4,Weak
+2026-12-22,HOROZ.IS,22.4,Weak
+2026-12-22,PSGYO.IS,22.2,Weak
+2026-12-22,KRSTL.IS,22.1,Weak
+2026-12-22,PSDTC.IS,22.0,Weak
+2026-12-22,GENIL.IS,21.9,Weak
+2026-12-22,NETAS.IS,21.7,Weak
+2026-12-22,FZLGY.IS,21.6,Weak
+2026-12-22,BRYAT.IS,21.5,Weak
+2026-12-22,SEGYO.IS,21.4,Weak
+2026-12-22,KMPUR.IS,21.3,Weak
+2026-12-22,CONSE.IS,21.1,Weak
+2026-12-22,KLKIM.IS,21.1,Weak
+2026-12-22,VESTL.IS,20.9,Weak
+2026-12-22,INFO.IS,20.9,Weak
+2026-12-22,ISKPL.IS,20.7,Weak
+2026-12-22,PAMEL.IS,20.6,Weak
+2026-12-22,ELITE.IS,20.5,Weak
+2026-12-22,SEGMN.IS,20.4,Weak
+2026-12-22,BALSU.IS,20.3,Weak
+2026-12-22,CWENE.IS,20.1,Weak
+2026-12-22,BLCYT.IS,20.1,Weak
+2026-12-22,QUAGR.IS,19.9,Weak
+2026-12-22,LUKSK.IS,19.8,Weak
+2026-12-22,KSTUR.IS,19.8,Weak
+2026-12-22,PRKAB.IS,19.6,Weak
+2026-12-22,PARSN.IS,19.5,Weak
+2026-12-22,DENGE.IS,19.3,Weak
+2026-12-22,ALCTL.IS,19.3,Weak
+2026-12-22,GRNYO.IS,19.1,Weak
+2026-12-22,OFSYM.IS,19.1,Weak
+2026-12-22,DOFER.IS,18.8,Weak
+2026-12-22,OTTO.IS,18.8,Weak
+2026-12-22,LRSHO.IS,18.7,Weak
+2026-12-22,RUBNS.IS,18.6,Weak
+2026-12-22,AHSGY.IS,18.4,Weak
+2026-12-22,ATEKS.IS,18.3,Weak
+2026-12-22,ULUSE.IS,18.3,Weak
+2026-12-22,OBASE.IS,18.1,Weak
+2026-12-22,RODRG.IS,18.0,Weak
+2026-12-22,AVTUR.IS,17.8,Weak
+2026-12-22,RAYSG.IS,17.8,Weak
+2026-12-22,MOPAS.IS,17.6,Weak
+2026-12-22,YYLGD.IS,17.6,Weak
+2026-12-22,AKSUE.IS,17.4,Weak
+2026-12-22,HURGZ.IS,17.3,Weak
+2026-12-22,GLCVY.IS,17.1,Weak
+2026-12-22,BVSAN.IS,17.1,Weak
+2026-12-22,KLMSN.IS,16.9,Weak
+2026-12-22,INGRM.IS,16.9,Weak
+2026-12-22,DOKTA.IS,16.7,Weak
+2026-12-22,KARTN.IS,16.6,Weak
+2026-12-22,CEOEM.IS,16.4,Weak
+2026-12-22,ODAS.IS,16.4,Weak
+2026-12-22,SOKE.IS,16.4,Weak
+2026-12-22,ARASE.IS,16.2,Weak
+2026-12-22,VKING.IS,16.1,Weak
+2026-12-22,PASEU.IS,15.9,Weak
+2026-12-22,DYOBY.IS,15.8,Weak
+2026-12-22,ZOREN.IS,15.7,Weak
+2026-12-22,KUVVA.IS,15.6,Weak
+2026-12-22,ERBOS.IS,15.5,Weak
+2026-12-22,SAMAT.IS,15.4,Weak
+2026-12-22,ADESE.IS,15.3,Weak
+2026-12-22,LINK.IS,15.1,Weak
+2026-12-22,CEMTS.IS,15.0,Weak
+2026-12-22,YESIL.IS,14.9,Weak
+2026-12-22,SKYMD.IS,14.8,Weak
+2026-12-22,BAGFS.IS,14.6,Weak
+2026-12-22,POLTK.IS,14.6,Weak
+2026-12-22,BURCE.IS,14.4,Weak
+2026-12-22,BRLSM.IS,14.4,Weak
+2026-12-22,ESEN.IS,14.2,Weak
+2026-12-22,AGROT.IS,14.1,Weak
+2026-12-22,GLBMD.IS,13.9,Weak
+2026-12-22,YYAPI.IS,13.9,Weak
+2026-12-22,PINSU.IS,13.8,Weak
+2026-12-22,TSGYO.IS,13.7,Weak
+2026-12-22,HATSN.IS,13.5,Weak
+2026-12-22,DESPC.IS,13.4,Weak
+2026-12-22,VKFYO.IS,13.4,Weak
+2026-12-22,IZENR.IS,13.2,Weak
+2026-12-22,CEMAS.IS,13.0,Weak
+2026-12-22,YIGIT.IS,13.0,Weak
+2026-12-22,KRVGD.IS,12.9,Weak
+2026-12-22,GENTS.IS,12.8,Weak
+2026-12-22,IZINV.IS,12.6,Weak
+2026-12-22,MAKTK.IS,12.5,Weak
+2026-12-22,TEKTU.IS,12.4,Weak
+2026-12-22,ICUGS.IS,12.3,Weak
+2026-12-22,DGATE.IS,12.1,Weak
+2026-12-22,ENSRI.IS,12.1,Weak
+2026-12-22,TATEN.IS,12.1,Weak
+2026-12-22,ECZYT.IS,11.8,Weak
+2026-12-22,BEYAZ.IS,11.8,Weak
+2026-12-22,BORLS.IS,11.6,Weak
+2026-12-22,CRDFA.IS,11.6,Weak
+2026-12-22,ESCAR.IS,11.4,Weak
+2026-12-22,EDATA.IS,11.2,Weak
+2026-12-22,TEZOL.IS,11.2,Weak
+2026-12-22,ULAS.IS,11.0,Weak
+2026-12-22,SKYLP.IS,10.9,Weak
+2026-12-22,SNICA.IS,10.8,Weak
+2026-12-22,PENGD.IS,10.6,Weak
+2026-12-22,BTCIM.IS,10.6,Weak
+2026-12-22,KONKA.IS,10.5,Weak
+2026-12-22,VSNMD.IS,10.3,Weak
+2026-12-22,YAYLA.IS,10.3,Weak
+2026-12-22,YATAS.IS,10.1,Weak
+2026-12-22,ANELE.IS,10.0,Weak
+2026-12-22,MERCN.IS,10.0,Weak
+2026-12-22,DGGYO.IS,9.8,Weak
+2026-12-22,TMPOL.IS,9.7,Weak
+2026-12-22,KTSKR.IS,9.6,Weak
+2026-12-22,GIPTA.IS,9.4,Weak
+2026-12-22,OSTIM.IS,9.4,Weak
+2026-12-22,EUHOL.IS,9.2,Weak
+2026-12-22,OBAMS.IS,9.1,Weak
+2026-12-22,TMSN.IS,9.0,Weak
+2026-12-22,TURSG.IS,8.9,Weak
+2026-12-22,HATEK.IS,8.8,Weak
+2026-12-22,PAPIL.IS,8.7,Weak
+2026-12-22,REEDR.IS,8.5,Weak
+2026-12-22,BURVA.IS,8.5,Weak
+2026-12-22,IMASM.IS,8.3,Weak
+2026-12-22,KAREL.IS,8.2,Weak
+2026-12-22,KAYSE.IS,8.1,Weak
+2026-12-22,MTRKS.IS,8.0,Weak
+2026-12-22,BRKVY.IS,7.9,Weak
+2026-12-22,BYDNR.IS,7.7,Weak
+2026-12-22,ZEDUR.IS,7.6,Weak
+2026-12-22,ONRYT.IS,7.5,Weak
+2026-12-22,SMRTG.IS,7.4,Weak
+2026-12-22,SURGY.IS,7.3,Weak
+2026-12-22,KZBGY.IS,7.2,Weak
+2026-12-22,ARENA.IS,7.0,Weak
+2026-12-22,AZTEK.IS,7.0,Weak
+2026-12-22,SASA.IS,6.8,Weak
+2026-12-22,VRGYO.IS,6.8,Weak
+2026-12-22,TLMAN.IS,6.5,Weak
+2026-12-22,AVOD.IS,6.5,Weak
+2026-12-22,BIGCH.IS,6.4,Weak
+2026-12-22,DAPGM.IS,6.3,Weak
+2026-12-22,GZNMI.IS,6.1,Weak
+2026-12-22,BINHO.IS,6.0,Weak
+2026-12-22,PATEK.IS,5.9,Weak
+2026-12-22,COSMO.IS,5.8,Weak
+2026-12-22,GRTHO.IS,5.6,Weak
+2026-12-22,DOFRB.IS,5.6,Weak
+2026-12-22,MEKAG.IS,5.5,Weak
+2026-12-22,DCTTR.IS,5.4,Weak
+2026-12-22,SDTTR.IS,5.2,Weak
+2026-12-22,GOKNR.IS,5.1,Weak
+2026-12-22,LYDYE.IS,5.0,Weak
+2026-12-22,TDGYO.IS,4.8,Weak
+2026-12-22,GATEG.IS,4.8,Weak
+2026-12-22,A1CAP.IS,4.7,Weak
+2026-12-22,KAPLM.IS,4.6,Weak
+2026-12-22,BARMA.IS,4.4,Weak
+2026-12-22,BUCIM.IS,4.3,Weak
+2026-12-22,MMCAS.IS,4.2,Weak
+2026-12-22,SUNTK.IS,4.1,Weak
+2026-12-22,EGEPO.IS,4.0,Weak
+2026-12-22,ARMGD.IS,3.9,Weak
+2026-12-22,BMSCH.IS,3.8,Weak
+2026-12-22,EKOS.IS,3.6,Weak
+2026-12-22,INVEO.IS,3.6,Weak
+2026-12-22,ATAGY.IS,3.4,Weak
+2026-12-22,SMRVA.IS,3.3,Weak
+2026-12-22,BINBN.IS,3.2,Weak
+2026-12-22,ALKA.IS,3.1,Weak
+2026-12-22,GLRYH.IS,3.0,Weak
+2026-12-22,SKBNK.IS,2.8,Weak
+2026-12-22,BULGS.IS,2.7,Weak
+2026-12-22,ALVES.IS,2.6,Weak
+2026-12-22,KLRHO.IS,2.6,Weak
+2026-12-22,KUYAS.IS,2.4,Weak
+2026-12-22,IHAAS.IS,2.3,Weak
+2026-12-22,HEDEF.IS,2.2,Weak
+2026-12-22,BIGTK.IS,2.0,Weak
+2026-12-22,ENDAE.IS,1.9,Weak
+2026-12-22,EMKEL.IS,1.8,Weak
+2026-12-22,DERHL.IS,1.7,Weak
+2026-12-22,PRZMA.IS,1.6,Weak
+2026-12-22,LIDER.IS,1.5,Weak
+2026-12-22,ALKLC.IS,1.4,Weak
+2026-12-22,GUNDG.IS,1.3,Weak
+2026-12-22,PEKGY.IS,1.1,Weak
+2026-12-22,DURKN.IS,1.0,Weak
+2026-12-22,LYDHO.IS,0.9,Weak
+2026-12-22,MAGEN.IS,0.8,Weak
+2026-12-22,ODINE.IS,0.7,Weak
+2026-12-22,RALYH.IS,0.6,Weak
+2026-12-22,UFUK.IS,0.4,Weak
+2026-12-22,DSTKF.IS,0.4,Weak
+2026-12-22,OZATD.IS,0.2,Weak
+2026-12-22,IEYHO.IS,0.1,Weak
