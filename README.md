@@ -9,8 +9,6 @@ Scores Turkish stocks, large US stocks and Binance USDT coins out of 100 every d
 - **Site:** plain HTML, CSS and JavaScript with no framework; works on phones and in dark mode
 - **Automation:** a GitHub Actions workflow runs the tests, refreshes the scores and publishes the site daily
 
-## What I learned
-Earlier versions traded automatically on paper. On US stocks, the momentum method appeared to earn 25.8% a year in the selection period, then lost 31.7% in a period it had never seen (January to December 2026), while buy and hold gained 10.4%. With $1,000 of capital, a $1.50 fee per order caused more than half of the loss. So the project dropped trading and became a tool that tests its own scores in public.
 
 ## Run it
 ```
